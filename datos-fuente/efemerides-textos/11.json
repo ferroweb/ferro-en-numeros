@@ -598,7 +598,20 @@
 {
 "id": 7685,
 "titulo": "A un paso de Primera",
-"texto": "3-1 a Central Córdoba en Rosario, con dos goles de Pastorini y uno de Garabal. Ferro quedó a un triunfo del ascenso, pero lo tuvo que definir en un Reducido."
+"texto": "3-1 a Central Córdoba en Rosario, con dos goles de Pastorini y uno de Garabal. A una fecha del final a Ferro le alcanzaba un empate para subir, pero perdió el último partido y tuvo que ganarse el ascenso en un desempate a cuatro.",
+"desarrollo": [
+"La Primera B de 1963 tuvo 17 equipos y se jugó a dos ruedas: 34 fechas, así que cada uno jugó 32 partidos y tuvo una fecha libre por rueda. El campeón subía a Primera. El sábado 30 de noviembre, por la anteúltima fecha, el Verdolaga fue a Rosario y le ganó 3-1 a Central Córdoba. Pastorini hizo dos y Garabal, el otro.",
+"Con ese triunfo, Ferro llegó a 42 puntos y dejó a San Telmo, Unión y Sarmiento de Junín a dos. En esa época el partido ganado valía dos puntos, así que con empatarle a Sarmiento en Caballito el 7 de diciembre ya estaba. No hubo caso: la visita ganó 2-1, San Telmo y Unión también ganaron, y la tabla terminó con cuatro equipos clavados en 42.",
+"Hubo que jugar un cuadrangular en canchas neutrales y ahí volvió a aparecer Juan A. Pastorini. Metió los dos del 2-0 a Sarmiento en la cancha de San Lorenzo el 14 de diciembre y el del 1-0 a Unión en Huracán, una semana después. El 28, otra vez en San Lorenzo, Oeste le ganó 3-1 a San Telmo con goles de Pastorini, Ángel Reynoso y Rubén Fernández. Tres partidos, tres triunfos, y 4 de los 6 goles del equipo en el desempate fueron de Pastorini.",
+"Así el equipo de Caballito volvió a Primera como campeón. No subió solo: la AFA también ascendió a Newell's, que había terminado sexto, para cerrar un reclamo que venía del torneo de 1961."
+],
+"fuentes": [
+{"nombre": "LaFerropedia: 1963 // Cerquita del ascenso", "url": "https://laferropedia.com/1963-cerquita-del-ascenso/"},
+{"nombre": "RSSSF: Argentina Second Level 1963", "url": "https://rsssf.org/tablesa/arg2-63.html"},
+{"nombre": "Historia y Fútbol: Argentina 1ra. «B» AFA 1963", "url": "https://josecarluccio.blogspot.com/2009/08/argentina-1ra-b-afa-1963.html"},
+{"nombre": "El Litoral: A 50 años de un final «no apto para cardíacos» (18/12/2013)", "url": "https://www.ellitoral.com/index.php/diarios/2013/12/18/deportes/DEPO-06.html"},
+{"nombre": "Wikipedia (es): Campeonato de Primera División B 1963 (Argentina)", "url": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_B_1963_(Argentina)"}
+]
 }
 ]
 }
