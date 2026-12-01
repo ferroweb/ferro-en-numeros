@@ -3,7 +3,19 @@
 {
 "id": 7720,
 "titulo": "Una pila que costó caro",
-"texto": "Ferro le ganaba 1-0 a Racing con gol de Carlos Arregui cuando una pila le pegó en la cabeza a un juez de línea y se suspendió el partido. Se completó dos semanas después: Racing empató y Ferro perdió la punta."
+"texto": "Ferro le ganaba 1-0 a Racing con gol de Carlos Arregui cuando una pila le pegó en la cabeza a un juez de línea y se suspendió el partido. Se completó doce días después: Racing empató sobre el final y Ferro dejó un punto en la pelea por el título.",
+"desarrollo": [
+"Jueves 1° de diciembre de 1983, fecha 32 del Metropolitano, Racing de visita en Caballito. Cada uno llegaba con una cuenta distinta en la cabeza: el Verdolaga peleaba el campeonato con Independiente y San Lorenzo, y la Academia miraba la tabla de los promedios, con el descenso respirándole en la nuca.",
+"Dirigía Ricardo Calabria. En el segundo tiempo le anularon un gol a Alberto Márcico, que protestó y se ganó la roja. Ferro siguió con diez, y aun así al rato apareció Carlos Arregui para el 1-0. Unos minutos después, una pila tirada desde la platea le pegó en la cabeza al juez de línea Orville Aragno. Calabria mandó a todos al vestuario cuando quedaban 15 minutos.",
+"Ese cuarto de hora se jugó recién el martes 13, en la cancha de Atlanta, cortado en dos tiempitos de 7 y 8 minutos. En el medio había cambiado el país: el 10 de diciembre asumió Raúl Alfonsín, así que el partido empezó en dictadura y terminó en democracia. Y cuando ya no quedaba nada, Carlos Caldeiro empató para Racing.",
+"Oeste cerró el Metropolitano tercero, a dos puntos de Independiente, que se quedó con el título. A Racing el empate tampoco lo salvó: ese mismo torneo se fue a la B."
+],
+"fuentes": [
+{"nombre": "LaFerropedia: La noche que nos robaron una estrella", "url": "https://laferropedia.com/1983-ferro-racing-suspension/"},
+{"nombre": "Infobae: Ferro vs. Racing, la historia del único partido que comenzó en dictadura y terminó en democracia (15/12/2019)", "url": "https://www.infobae.com/deportes-2/2019/12/15/ferro-vs-racing-la-historia-del-unico-partido-que-comenzo-en-dictadura-y-termino-en-democracia/"},
+{"nombre": "Abrí la cancha: 1983, el año del durísimo descenso de Racing", "url": "https://abrilacancha.com.ar/2021/06/13/1983-el-ano-del-durisimo-descenso-de-racing/"},
+{"nombre": "Wikipedia (en): 1983 Argentine Primera División", "url": "https://en.wikipedia.org/wiki/1983_Argentine_Primera_Divisi%C3%B3n"}
+]
 }
 ],
 "12-02": [
