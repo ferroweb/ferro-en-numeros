@@ -22,7 +22,22 @@
 {
 "id": 7726,
 "titulo": "Primer paso en las rondas finales",
-"texto": "1-0 a Gimnasia de Jujuy en Caballito en la ida de los cuartos del Nacional 81. En Jujuy repitió el resultado y en semis lo esperaba Vélez."
+"texto": "Arrancaban los cruces del Nacional 81 y Ferro abrió la serie con Gimnasia de Jujuy ganando 1-0 de local. Con otro 1-0 en Jujuy se metió en semis, donde esperaba Vélez.",
+"desarrollo": [
+"Ferro venía de quedarse con las ganas en el Metropolitano: terminó segundo, con 49 puntos contra los 50 de Boca. El Nacional se jugaba con 28 equipos en cuatro zonas de siete y a los cruces pasaban los dos primeros de cada una. El equipo de Carlos Timoteo Griguol ganó la zona B con 22 puntos en 14 partidos, tres más que River, que también pasó.",
+"Del otro lado apareció Gimnasia de Jujuy, escolta de Rosario Central en la zona A. La ida fue el miércoles 2 de diciembre en el Etcheverri y quedó 1-0 para el Verdolaga. Cuatro días después, en el 23 de Agosto, Oeste volvió a ganar por la mínima y cerró la serie 2-0.",
+"En semis tocó Vélez: 2-1 de visitante y 1-1 de local. En la final apareció otra vez River, al que le había ganado los dos partidos de la zona. Ahora la mano vino al revés: 1-0 para River en el Monumental y otro 1-0 en Caballito, con gol de Mario Kempes. Fue el segundo subcampeonato del año; el desquite llegó al año siguiente, cuando el equipo de Caballito ganó el Nacional 82."
+],
+"fuentes": [
+{ "nombre": "Wikipedia (es): Campeonato Nacional 1981 (Argentina)", "url": "https://es.wikipedia.org/wiki/Campeonato_Nacional_1981_(Argentina)" },
+{ "nombre": "Wikipedia (en): 1981 Argentine Primera División", "url": "https://en.wikipedia.org/wiki/1981_Argentine_Primera_Divisi%C3%B3n" },
+{ "nombre": "Wikipedia (en): 1981 Campeonato Nacional finals", "url": "https://en.wikipedia.org/wiki/1981_Campeonato_Nacional_finals" },
+{ "nombre": "RSSSF: Argentina 1981", "url": "https://rsssf.org/tablesa/arg81.html" },
+{ "nombre": "RSSSF: Final Tables Argentina 1981-1990", "url": "https://rsssf.org/tablesa/arghist-pro1980s.html" },
+{ "nombre": "Fútbol Argentino: Crónicas y Estadísticas 1981 (historical-lineups)", "url": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1981.pdf" },
+{ "nombre": "Wikipedia (en): Carlos Timoteo Griguol", "url": "https://en.wikipedia.org/wiki/Carlos_Timoteo_Griguol" },
+{ "nombre": "VAVEL: Un River-Ferro para la historia, la final del Nacional ´81 (27/07/2014)", "url": "https://www.vavel.com/ar/futbol-argentino/2014/07/27/riverplate/373423.html" }
+]
 }
 ],
 "12-03": [
