@@ -44,7 +44,19 @@
 {
 "id": 7754,
 "titulo": "Dos goles en Mar del Plata",
-"texto": "Héctor Luppo y el Ratón José Leonardi hicieron los goles del triunfo ante San Lorenzo de Mar del Plata, en la antepenúltima fecha del Nacional 67."
+"texto": "Héctor Luppo y el Ratón José Leonardi hicieron los goles del triunfo ante San Lorenzo de Mar del Plata, en la antepenúltima fecha del Nacional 67.",
+"desarrollo": [
+"En el 67 la temporada traía dos torneos. Primero el Metropolitano y después el Nacional, que juntaba a doce clubes salidos del Metro con cuatro del interior que llegaban por el Torneo Regional. Se jugaba a una sola rueda, quince partidos por equipo. El Verdolaga se había metido terminando quinto en su zona del Metropolitano, con 24 puntos en 22 partidos.",
+"La fecha 13 lo mandó a Mar del Plata, al estadio General San Martín, a visitar a San Lorenzo, uno de los cuatro del interior. Ferro volvió de La Feliz con un 2-0 en el bolso. A los marplatenses el torneo se les hizo larguísimo: cerraron anteúltimos entre dieciséis, con una sola victoria en quince partidos.",
+"Oeste terminó noveno entre dieciséis, igualado con Platense en 15 puntos: cinco ganados, cinco empatados y cinco perdidos, con 21 goles a favor y 22 en contra. La vuelta olímpica la dio Independiente, que sumó 26."
+],
+"fuentes": [
+{"nombre": "RSSSF: Argentina 1967", "url": "https://rsssf.org/tablesa/arg67.html"},
+{"nombre": "Wikipedia (en): 1967 Argentine Primera División", "url": "https://en.wikipedia.org/wiki/1967_Argentine_Primera_Divisi%C3%B3n"},
+{"nombre": "Wikipedia (es): Campeonato Nacional 1967 (Argentina)", "url": "https://es.wikipedia.org/wiki/Torneo_Nacional_1967_(Argentina)"},
+{"nombre": "Historical Lineups: anuario 1967 (fecha 13 del Nacional)", "url": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"},
+{"nombre": "Pasión Granate: Campeonato Nacional 1967", "url": "https://pasiongranate.com.ar/campeonatos-nacional-1967/"}
+]
 }
 ],
 "12-04": [
