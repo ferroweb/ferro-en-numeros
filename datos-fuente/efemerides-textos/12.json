@@ -63,7 +63,19 @@
 {
 "id": 15258,
 "titulo": "Lejos de casa, en el peor momento",
-"texto": "Con el Templo suspendido, Ferro hizo de local en Atlanta y perdió 2-0 con Platense, justo cuando peleaba punto a punto el Metro 83 con San Lorenzo e Independiente."
+"texto": "Con el Templo suspendido, Ferro hizo de local en Atlanta y perdió 2-0 con Platense, justo cuando peleaba punto a punto el Metro 83 con San Lorenzo e Independiente.",
+"desarrollo": [
+"El Metropolitano 83 era una maratón: diecinueve equipos, treinta y seis partidos para cada uno y uno libre en cada fecha. El Ferro de Carlos Griguol llegó a diciembre prendido en la pelea grande con Independiente y San Lorenzo.",
+"El jueves 1° le ganaba 1-0 a Racing en Caballito, con gol de Arregui, cuando un proyectil le pegó en la cabeza a un juez de línea y el partido se suspendió a los 75 minutos.",
+"Tres días después, el domingo 4, el Verdolaga recibió a Platense en la cancha de Atlanta, donde terminó jugando también lo que le quedaba de local. Platense, que cerraría el torneo undécimo entre diecinueve, lo ganó 2-0.",
+"A los pocos días Oeste le ganó 2-1 a Boca, que hacía de local en esa misma cancha. El martes 13 se jugaron los quince minutos que faltaban con Racing y Caldeiro lo empató sobre el final. Dos días después, Ferro perdió 1-0 en Rosario con Central. Independiente dio la vuelta en la última fecha, 2-0 a Racing, y cerró con 48 puntos. San Lorenzo quedó con 47 y el equipo de Caballito, tercero, con 46."
+],
+"fuentes": [
+{"nombre": "RSSSF: Argentina 1983", "url": "https://rsssf.org/tablesa/arg83.html"},
+{"nombre": "Wikipedia (en): 1983 Argentine Primera División", "url": "https://en.wikipedia.org/wiki/1983_Argentine_Primera_Divisi%C3%B3n"},
+{"nombre": "Historical Lineups: anuario AFA 1983 (fechas 32 a 38)", "url": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1983.pdf"},
+{"nombre": "Infobae: Ferro vs. Racing, la historia del único partido que comenzó en dictadura y terminó en democracia (15/12/2019)", "url": "https://www.infobae.com/deportes-2/2019/12/15/ferro-vs-racing-la-historia-del-unico-partido-que-comenzo-en-dictadura-y-termino-en-democracia/"}
+]
 }
 ],
 "12-05": [
