@@ -82,7 +82,24 @@
 {
 "id": 15264,
 "titulo": "Campeón contra campeón",
-"texto": "El campeón del Nacional 82 visitó al futuro campeón del Metro: 2-0 para Estudiantes. A la media hora, Miguel Russo y el Ciruja Garré se fueron expulsados."
+"texto": "El campeón del Nacional 82 visitó al futuro campeón del Metro: 2-0 para Estudiantes. A la media hora, Miguel Russo y el Ciruja Garré se fueron expulsados.",
+"desarrollo": [
+"Ferro venía de ser campeón del Nacional 82: el equipo de Griguol le ganó la final a Quilmes con un 0-0 y un 2-0. En la segunda mitad del año arrancó el Metropolitano, diecinueve equipos a dos ruedas, que recién se iba a definir en febrero del 83.",
+"El 5 de diciembre tocaba Estudiantes, que dirigía Carlos Bilardo. A la media hora ya no había veintidós en cancha: Russo y el Ciruja se agredieron y el árbitro los sacó a los dos. Con diez por lado lo ganó el Pincha, 2-0.",
+"Estudiantes terminó dando la vuelta con 54 puntos, dos más que Independiente, y la festejó en Córdoba el 14 de febrero del 83, tras un 2-0 a Talleres. Oeste cerró ese Metro con 37 puntos en 36 partidos: 11 ganados, 15 empatados y 10 perdidos.",
+"Cuatro años después de aquella roja, Garré fue campeón del mundo con la Selección."
+],
+"fuentes": [
+{"nombre": "Historical Lineups: anuario AFA 1982 (Metropolitano, diciembre)", "url": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1982.pdf"},
+{"nombre": "RSSSF: Argentina 1982", "url": "https://rsssf.org/tablesa/arg82.html"},
+{"nombre": "Wikipedia (en): 1982 Argentine Primera División", "url": "https://en.wikipedia.org/wiki/1982_Argentine_Primera_Divisi%C3%B3n"},
+{"nombre": "Wikipedia (es): Campeonato de Primera División 1982 (Argentina)", "url": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1982_(Argentina)"},
+{"nombre": "Pregón (Jujuy): Hace 40 años, se consagraba campeón Estudiantes con Bilardo (13/2/2023)", "url": "https://www.pregon.com.ar/nota/19394/2023/02/hace-40-anos-se-consagraba-campeon-estudiantes-con-bilardo"},
+{"nombre": "Estudiantes de La Plata: Gloria al gran campeón del Metro 82 (14/2/2021)", "url": "https://estudiantesdelaplata.com/gloria-al-gran-campeon-del-metro-82/"},
+{"nombre": "Wikipedia (en): Carlos Bilardo", "url": "https://en.wikipedia.org/wiki/Carlos_Bilardo"},
+{"nombre": "Wikipedia (en): Oscar Garré", "url": "https://en.wikipedia.org/wiki/Oscar_Garr%C3%A9"},
+{"nombre": "Wikipedia (es): Oscar Garré", "url": "https://es.wikipedia.org/wiki/Oscar_Garr%C3%A9"}
+]
 }
 ],
 "12-06": [
