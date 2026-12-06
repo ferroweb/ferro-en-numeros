@@ -106,7 +106,24 @@
 {
 "id": 7800,
 "titulo": "Primero en el reducido",
-"texto": "2-0 a San Telmo con goles de Vidal y Weber en la última fecha del reducido. Ferro quedó primero y se metió en el cuadrangular que definía el ascenso."
+"texto": "2-0 a San Telmo con goles de Vidal y Weber en la última fecha del reducido. Ferro quedó primero y se metió en el cuadrangular que definía el ascenso.",
+"desarrollo": [
+"No era la primera vez que Ferro se arrimaba. En 1969, también desde la B, había llegado al reclasificatorio contra clubes de Primera y se quedó con las ganas. En el 70 el camino volvía a pasar por ahí: dieciséis equipos a treinta fechas, los ocho mejores a un Torneo Campeonato de una sola rueda y los dos primeros de ese grupo a jugarse el ascenso con dos de Primera.",
+"Oeste ganó ese grupo y el 2-0 a San Telmo fue el broche. Faltaba lo más difícil: un cuadrangular en canchas neutrales, todo en una semana, contra Colón y Quilmes, que venían de Primera, y Almirante Brown, el otro que había salido de la B.",
+"El 12 de diciembre le metió tres a Colón en la cancha de Unión. El 15 le ganó 3-1 a Almirante Brown en la de Argentinos, y el 19 cerró con un 4-0 a Quilmes en Huracán. Tres de tres, con diez goles a favor y uno solo en contra.",
+"Colón se salvó, Quilmes se fue a la B y Almirante Brown siguió en el ascenso. El equipo de Caballito, en cambio, arrancaba 1971 otra vez en Primera."
+],
+"fuentes": [
+{"nombre": "RSSSF: Argentina Second Level 1970", "url": "https://rsssf.org/tablesa/arg2-70.html"},
+{"nombre": "RSSSF: Argentina Second Level 1969", "url": "https://rsssf.org/tablesa/arg2-69.html"},
+{"nombre": "RSSSF: Club Ferrocarril Oeste", "url": "https://rsssf.org/tablesf/fco.html"},
+{"nombre": "Historical Lineups: anuario AFA 1970 (Reclasificatorio, diciembre)", "url": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1970.pdf"},
+{"nombre": "Wikipedia (es): Campeonato de Primera División B 1970 (Argentina)", "url": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_B_1970_(Argentina)"},
+{"nombre": "Wikipedia (en): 1970 Argentine Primera División", "url": "https://en.wikipedia.org/wiki/1970_Argentine_Primera_Divisi%C3%B3n"},
+{"nombre": "Wikipedia (en): 1969 Argentine Primera División", "url": "https://en.wikipedia.org/wiki/1969_Argentine_Primera_Divisi%C3%B3n"},
+{"nombre": "El Litoral: «Si pelea Monzón, Colón gana» (9/3/2025)", "url": "https://www.ellitoral.com/actualidad-sabalera/monzon-boxeo-colon-leyenda-almirantebrown-reclasificatorio-ascenso-primeranacional_0_NtWjMKn4pg.amp.html"},
+{"nombre": "El Litoral: Una goleada inolvidable para seguir en la A (14/2/2024)", "url": "https://www.ellitoral.com/actualidad-sabalera/colon-almirante-brown-historial-goleada-inolvidable-batman-buttice_0_YKpgH35eAe.amp.html"}
+]
 }
 ],
 "12-07": [
