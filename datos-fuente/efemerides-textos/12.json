@@ -130,7 +130,24 @@
 {
 "id": 7870,
 "titulo": "Goleada con el Zurdo",
-"texto": "Con Miguel Ángel López en el banco, 4-1 a Unión en Santa Fe: Leonardo Itabel, Gabriel Vales, Héctor Cúper y Oscar Garré."
+"texto": "Con el Zurdo López en el banco, Ferro le ganó 4-1 a Unión en Santa Fe con goles de Cúper, Vales, Itabel y Garré.",
+"desarrollo": [
+"La temporada 1987/88 arrancó con otro nombre en el banco de Ferro: Miguel Ángel López, el Zurdo, en el lugar de Timoteo Griguol. No era un desconocido en Caballito, porque en 1967 había jugado 23 partidos con la camiseta verdolaga. Se estrenó como técnico el 30 de agosto con un 0-0 ante Talleres en Córdoba.",
+"El viernes 4 de diciembre el equipo empató 1-1 de visitante con Racing de Córdoba, y apenas tres días después, el lunes 7, visitó a Unión en Santa Fe por la fecha 18. Esa vez se le abrió el arco: 4-1, con goles de Cúper, Vales, Itabel y Garré.",
+"Fue mucho gol para lo que acostumbraba ese Ferro, que en los 38 partidos del torneo hizo 27. Terminó 14° entre 20, con 33 puntos y 19 empates, justo la mitad de los partidos.",
+"Newell's dio la vuelta. A Unión le fue bastante peor que a Ferro: quedó 18° y bajó a la B por promedio, junto con Banfield. El Zurdo, por su parte, se quedó esa sola temporada en el banco de Oeste y dirigió hasta abril de 1988."
+],
+"fuentes": [
+{ "nombre": "RSSSF: Argentina 1987/88", "url": "https://rsssf.org/tablesa/arg88.html" },
+{ "nombre": "Historical Lineups: anuario AFA 1987/88 (fechas 17 y 18)", "url": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1987-88.pdf" },
+{ "nombre": "worldfootball.net: Primera División 1987/88, fecha 18", "url": "https://www.worldfootball.net/schedule/arg-primera-division-1987-1988-spieltag/18" },
+{ "nombre": "worldfootball.net: Primera División 1987/88, fecha 1", "url": "https://www.worldfootball.net/schedule/arg-primera-division-1987-1988-spieltag/1" },
+{ "nombre": "Wikipedia (en): 1987–88 Argentine Primera División", "url": "https://en.wikipedia.org/wiki/1987%E2%80%9388_Argentine_Primera_Divisi%C3%B3n" },
+{ "nombre": "Wikipedia (en): Miguel Ángel López (footballer)", "url": "https://en.wikipedia.org/wiki/Miguel_%C3%81ngel_L%C3%B3pez_(footballer)" },
+{ "nombre": "Wikipedia (en): Carlos Timoteo Griguol", "url": "https://en.wikipedia.org/wiki/Carlos_Timoteo_Griguol" },
+{ "nombre": "LaFerropedia: ficha de Miguel Ángel López como DT", "url": "https://laferropedia.com/persona/miguel-angel-lopez-ii/" },
+{ "nombre": "LaFerropedia: ficha de Miguel Ángel López como jugador", "url": "https://laferropedia.com/persona/miguel-angel-lopez-ii-2/" }
+]
 }
 ],
 "12-08": [
