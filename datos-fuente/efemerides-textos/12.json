@@ -154,7 +154,21 @@
 {
 "id": 7878,
 "titulo": "Seis partidos seguidos con gol",
-"texto": "Enrique Gainzarain marcó en su sexto partido consecutivo y fue el único gol del 1-0 a Vélez en el clásico del Oeste."
+"texto": "Enrique Gainzarain marcó en su sexto partido consecutivo y fue el único gol del 1-0 a Vélez en el clásico del Oeste.",
+"desarrollo": [
+"En 1927 la Primera se jugaba con la mesa larga: 34 clubes, todos contra todos a una sola rueda, 33 partidos por cabeza. El campeón fue San Lorenzo.",
+"El clásico con Vélez se jugó el jueves 8 de diciembre, y Ferro se lo quedó por 1 a 0. Ese año las dos campañas no se parecieron en nada. Oeste terminó cuarto con 47 puntos: de sus 33 partidos ganó 19, empató 9 y perdió apenas 5, con 58 goles a favor y 36 en contra. Vélez quedó 24° entre 34, con 27 puntos y 62 goles recibidos.",
+"A Gainzarain, el del gol de ese jueves, lo esperaba un 1928 de pasaporte. Viajó a Ámsterdam con la Selección para los Juegos Olímpicos y jugó un partido en el torneo de fútbol, que terminó con Uruguay en lo más alto y Argentina colgándose la medalla de plata."
+],
+"fuentes": [
+{ "nombre": "RSSSF: Argentina 1927 (resultados por fecha y tabla final)", "url": "https://rsssf.org/tablesa/arg27.html" },
+{ "nombre": "RSSSF: Ferro Carril Oeste vs Vélez Sarsfield, historial", "url": "https://rsssf.org/tablesf/ferrovelez.html" },
+{ "nombre": "Wikipedia (en): 1927 Argentine Primera División", "url": "https://en.wikipedia.org/wiki/1927_Argentine_Primera_Divisi%C3%B3n" },
+{ "nombre": "Wikipedia (en): Enrique Gainzarain", "url": "https://en.wikipedia.org/wiki/Enrique_Gainzarain" },
+{ "nombre": "Olympedia: fútbol masculino, Ámsterdam 1928", "url": "https://www.olympedia.org/results/33615" },
+{ "nombre": "RSSSF: Juegos Olímpicos de 1928, fútbol", "url": "https://rsssf.org/tableso/ol1928f.html" },
+{ "nombre": "LaFerropedia: 1927, Gainzarain también en el clásico", "url": "https://laferropedia.com/1927-gainzarain-tambien-en-el-clasico/" }
+]
 }
 ],
 "12-09": [
