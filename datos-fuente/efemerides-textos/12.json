@@ -175,7 +175,20 @@
 {
 "id": 7908,
 "titulo": "Mano a mano por el Metro",
-"texto": "1-0 a Central en Rosario con gol de Hugo Noremberg. El equipo de Timoteo seguía mano a mano con Argentinos y Estudiantes en el Metro 84."
+"texto": "1-0 a Central en Rosario con gol de Hugo Noremberg. El equipo de Timoteo seguía mano a mano con Argentinos y Estudiantes en el Metro 84.",
+"desarrollo": [
+"Diciembre del 84 y al Metropolitano ya se le veía el final: el domingo 9 se jugó la fecha 36 y quedaban dos. El Verdolaga tenía guardado en la vitrina el Nacional de ese mismo año, el de la final con River, y en el Metro estaba metido en la pelea de arriba. Ese domingo Argentinos le ganó 2-0 a Newell's, de local pero en la cancha de Ferro, así que no había margen para aflojar.",
+"El equipo de Griguol visitó a Rosario Central y se trajo el 1-0. A Central, en cambio, el Metro le dejó la peor noticia: terminó 18°, con 25 puntos, y la tabla de promedios lo mandó a la B junto con Atlanta.",
+"Oeste llegó a la última fecha igualado en la punta con Argentinos, y el fixture le puso enfrente justo a Estudiantes, que venía dos puntos atrás. Fue 1-1. Argentinos le ganó 1-0 a Temperley y dio la vuelta por un punto: 51 contra los 50 de Ferro. Estudiantes quedó tercero, con 48."
+],
+"fuentes": [
+{"nombre": "Fútbol Argentino: Crónicas y Estadísticas, 1984 (fichas de la fecha 36 y tabla final)", "url": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1984.pdf"},
+{"nombre": "Wikipedia (es): Campeonato de Primera División 1984 (Metropolitano)", "url": "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1984_(Argentina)"},
+{"nombre": "Wikipedia (en): 1984 Argentine Primera División", "url": "https://en.wikipedia.org/wiki/1984_Argentine_Primera_Divisi%C3%B3n"},
+{"nombre": "RSSSF: Argentina 1984 (resultados por fecha, tabla y promedios)", "url": "https://rsssf.org/tablesa/arg84.html"},
+{"nombre": "Historia del más popular: Metropolitano 1984, 2ª parte (fecha 36, 9/12/1984)", "url": "https://historiadelmaspopular.blogspot.com/2015/10/campeonato-metropolitano-1984-2-parte.html"},
+{"nombre": "LaFerropedia: 1984, peleando hasta el final", "url": "https://laferropedia.com/1984-peleando-hasta-el-final/"}
+]
 }
 ],
 "12-10": [
