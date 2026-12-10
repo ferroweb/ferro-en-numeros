@@ -195,7 +195,21 @@
 {
 "id": 15285,
 "titulo": "Con uno más y sin premio",
-"texto": "Expulsaron a Rogelio Delgado a los 15 minutos, pero Independiente ganó 1-0 con un cabezazo de Martín Ubaldi a Germán Burgos. Cierre de la primera rueda del 89/90."
+"texto": "Expulsaron a Rogelio Delgado a los 15 minutos, pero Independiente ganó 1-0 con un cabezazo de Martín Ubaldi a Germán Burgos. Cierre de la primera rueda del 89/90.",
+"desarrollo": [
+"El domingo 10 de diciembre del 89 se cerraba la primera rueda: fecha 19 de un torneo largo, de 38, que después se iba de vacaciones hasta fines de enero. Ferro venía de dos partidos sin que le hicieran goles, 0-0 con Vélez y 2-0 a Instituto, y le tocaba ir a Avellaneda a visitar al campeón vigente, que llegaba a un punto de River, el puntero.",
+"Con ese 1-0 de Ubaldi, y con River perdiendo en la misma fecha contra Unión, Independiente se adelantó y cerró la primera mitad arriba de todos, con 26 puntos contra 25. Lo que vino después ya no fue tan rojo: en la segunda rueda se le pasó River, que se quedó con el título con 53 puntos, siete más que los 46 con los que Independiente terminó segundo.",
+"La cuenta con los de Avellaneda quedó abierta hasta la última fecha. En Caballito, el Verdolaga le ganó 2-0 con goles de González y de Kuzemka. Terminó con 39 puntos, igualado con Gimnasia y Racing, y por diferencia de gol quedó sexto: 11 triunfos, 17 empates y 10 derrotas en 38 partidos."
+],
+"fuentes": [
+{"nombre": "RSSSF: Argentina 1989/90 (resultados por fecha, tabla de la primera rueda y tabla final)", "url": "https://rsssf.org/tablesa/arg90.html"},
+{"nombre": "worldfootball.net: Primera División 1989/1990, todos los partidos", "url": "https://worldfootball.net/all_matches/arg-primera-division-1989-1990"},
+{"nombre": "Wikipedia (en): 1989–90 Argentine Primera División", "url": "https://en.wikipedia.org/wiki/1989%E2%80%9390_Argentine_Primera_Divisi%C3%B3n"},
+{"nombre": "Historia de Independiente: Primera División 1989/90, subcampeón (fichas por fecha)", "url": "https://historiadeindependiente.blogspot.com/2016/06/primera-division-198990-subcampeon.html"},
+{"nombre": "Wikipedia (en): Rogelio Delgado (campeón 1988/89 con Independiente)", "url": "https://en.wikipedia.org/wiki/Rogelio_Delgado"},
+{"nombre": "LaFerropedia: Arriba Kuzemka (Ferro 1989/90)", "url": "https://laferropedia.com/kuzemka-ferro-1989-1990-garre/"},
+{"nombre": "LaFerropedia: 1989, final de la primera rueda", "url": "https://laferropedia.com/1989-final-de-la-primera-rueda/"}
+]
 }
 ],
 "12-11": [
