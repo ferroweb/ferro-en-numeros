@@ -216,7 +216,22 @@
 {
 "id": 15290,
 "titulo": "El cuarto puesto de 1927",
-"texto": "Derrota 3-0 con Boca en un partido postergado, pero la temporada ya estaba hecha: cuarto puesto inédito, con 19 victorias, 9 empates y 5 derrotas."
+"texto": "Derrota 3-0 con Boca en un partido postergado, en un año que igual quedó en la historia: cuarto puesto, el mejor hasta entonces, con 19 victorias, 9 empates y 5 derrotas.",
+"desarrollo": [
+"El de 1927 fue el campeonato de la unificación. Después de años con dos asociaciones repartiéndose los clubes, quedaron todos en la misma liga: 34 equipos a una sola rueda, 33 partidos para cada uno. Se arrancó en marzo y el último partido que pesaba en la pelea por el título se jugó recién el 12 de febrero de 1928.",
+"El domingo 11 de diciembre, con el año casi terminado, Ferro recibió a Boca en su cancha para jugar la fecha 19, que había quedado pendiente. Ganó Boca 3 a 0. Era un equipo de otro planeta: en todo el torneo perdió apenas 2 de sus 33 partidos, y Domingo Tarasconi terminó goleador del campeonato con 35 goles.",
+"Para el Verdolaga igual fue un año para guardar: la mejor campaña que había hecho en Primera hasta ese momento. Terminó cuarto entre 34, con 47 puntos: de sus 33 partidos ganó 19, empató 9 y perdió 5, con 58 goles a favor y 36 en contra. Más arriba quedaron Lanús (50 puntos), Boca (56) y San Lorenzo (57).",
+"La vuelta de tuerca es que el título se terminó de definir en la cancha de Ferro. San Lorenzo llegó a 1928 con partidos pendientes y se llevó los últimos cinco al hilo. El que cerró la cuenta fue el 12 de febrero: 3 a 1 a Barracas Central, en el estadio de Oeste. Así se quedó con la copa, por un punto nomás sobre Boca."
+],
+"fuentes": [
+{"nombre": "RSSSF: Argentina 1927 (resultados por fecha y tabla final)", "url": "https://rsssf.org/tablesa/arg27.html"},
+{"nombre": "Historia de Boca Juniors: Ferro Carril Oeste 0 - Boca Juniors 3, Campeonato 1927", "url": "https://historiadeboca.com.ar/partido/ferro-0-boca-3-campeonato-1927/4814.html"},
+{"nombre": "Historia de Boca Juniors: Campeonato 1927, campaña completa", "url": "https://www.historiadeboca.com.ar/campeonato-1927/1927/1011.html"},
+{"nombre": "Wikipedia (es): Campeonato de Primera División 1927 (Argentina)", "url": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1927_(Argentina)"},
+{"nombre": "Wikipedia (en): 1927 Argentine Primera División", "url": "https://en.wikipedia.org/wiki/1927_Argentine_Primera_Divisi%C3%B3n"},
+{"nombre": "RSSSF: Club Ferrocarril Oeste (posiciones por temporada)", "url": "https://rsssf.org/tablesf/fco.html"},
+{"nombre": "LaFerropedia: 1927, partido postergado", "url": "https://laferropedia.com/1927-partido-postergado/"}
+]
 }
 ],
 "12-12": [
