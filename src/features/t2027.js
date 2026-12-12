@@ -246,9 +246,31 @@ function dibujarComparacion(cont, a) {
   cont.append(c);
 }
 
+// ---------- Portada: las noticias de la temporada que viene, arriba de todo en Inicio ----------
+function dibujarPortada(m) {
+  const l = $("#t27-port-l"); if (!l) return;
+  const tarj = (href, foto, alt, eti, nombre, lineas) => {
+    const a = el("a", "t27-port-c"); a.href = href;
+    const img = el("img"); img.src = BASE + foto; img.alt = alt; a.append(img);
+    const t = el("div"); t.append(el("span", "t27-eti", eti), el("b", null, nombre)); lineas.forEach(x => t.append(el("span", null, x)));
+    t.append(el("span", "t27-port-ir", "Ver más →")); a.append(t); return a;
+  };
+  if (m.dt) {
+    const c = m.dt.clubes || []; const pj = c.reduce((s, x) => s + x.pj, 0), pts = c.reduce((s, x) => s + x.g * 3 + x.e, 0);
+    l.append(tarj("#/t2027/dt", m.dt.foto, m.dt.nombre, "El nuevo DT de Ferro", m.dt.nombre,
+      [`Firmó hasta ${m.dt.contrato_hasta}. Lo presentaron el ${fechaCorta(m.dt.presentado)}.`, `${pj} partidos como DT de Primera en ${c.length} clubes: ${fmtPct(pct(pts, pj))} de los puntos.`]));
+  }
+  (m.altas || []).forEach(a => {
+    l.append(tarj("#/t2027/refuerzos", a.foto, a.nombre, `Refuerzo · ${fechaCorta(a.fecha)}`, a.nombre,
+      [`${a.puesto}. Llega ${a.condicion} desde ${a.llega_de} y firmó hasta el ${a.contrato_hasta}.`, a.intro.split(". ")[0] + "."]));
+  });
+  if (l.children.length) $("#t27-portada").hidden = false;
+}
+
 export default {
   init() {
     const m = DATA.mercado; if (!m) return;
+    try { dibujarPortada(m); } catch (e) { console.error("Temporada 2027: portada", e); }
     try { if (m.dt) { dibujarDT(m.dt); dibujarDTyFerro(m.dt); } } catch (e) { console.error("Temporada 2027: DT", e); }
     try { (m.altas || []).forEach(dibujarAlta); } catch (e) { console.error("Temporada 2027: altas", e); }
   },
