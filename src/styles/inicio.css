@@ -88,3 +88,21 @@
 .dos-p .ur-m { gap: 10px; }
 @media (max-width: 420px) { .pp-reloj { width: 76px; } .pp-c { gap: 10px; } }
 @media (prefers-reduced-motion: reduce) { .rj-arco { transition: none; } }
+
+/* Portada más compacta: las novedades van primero; efemérides y último partido, más chicos */
+.efem { padding: 12px 16px 10px; }
+.efem .efem-cab h2 { font-size: clamp(18px, 3vw, 22px); }
+.efem .ef-h { margin: 8px 0; }
+.efem .ef-h.grande .ef-anio b { font-size: 28px; }
+.efem .ef-h.grande h4 { font-size: clamp(18px, 3vw, 22px); }
+.efem .ef-h p { font-size: 14.5px; }
+/* En la portada queda solo la historia del día; el resto (partidos, nacimientos, debuts) está en «Ver todo el día». */
+.efem .ef-mini { display: none; }
+.dos-p { margin-top: 10px; }
+.dos-p > :only-child { grid-column: auto; }
+.ult-res, .prox-p { padding: 10px 14px; border-radius: 12px; }
+.dos-p .ur-m { margin: 6px 0; }
+.dos-p .ur-n { font-size: clamp(16px, 1.8vw, 20px); }
+.dos-p .ur-g { font-size: clamp(30px, 3.6vw, 38px); }
+.dos-p .ur-x { font-size: 22px; }
+.ult-res .lee { margin-top: 6px; font-size: 13px; }

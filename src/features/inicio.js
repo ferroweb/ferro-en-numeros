@@ -40,17 +40,20 @@ cinta.append(span("Hallazgos activos:", String(DATA.hallazgos.length + (DATA.nov
 
 export function initNovedadesHoy() {
   const N = (DATA.novedades || []).filter(novedadVigente); if (!N.length) return;
-  const ult = N.map(n => n.fecha).sort().pop(); const hoyL = N.filter(n => n.fecha === ult);
+  const ult = N.map(n => n.fecha).sort().pop();
+  // Entran las del último día y las del anterior, para que una noticia de ayer no quede tapada por la de hoy.
+  const desde = new Date(new Date(ult + "T12:00:00") - 864e5).toISOString().slice(0, 10);
+  const hoyL = N.filter(n => n.fecha >= desde).sort((x, y) => y.fecha.localeCompare(x.fecha)); const variosDias = hoyL.some(n => n.fecha !== ult);
   const hoyIso = new Date(Date.now() - 3 * 3600e3).toISOString().slice(0, 10);
   const dias = Math.round((new Date(hoyIso) - new Date(ult)) / 864e5);
   $("#hoy").hidden = false; $("#nav-hoy").hidden = false;
-  $("#hoy-t").textContent = dias === 0 ? "Las novedades de hoy" : dias === 1 ? "Las novedades de ayer" : "Las últimas novedades";
-  $("#hoy-f").textContent = fechaLarga(ult) + ` · ${hoyL.length} ${hoyL.length === 1 ? "hallazgo nuevo" : "hallazgos nuevos"}`;
+  $("#hoy-t").textContent = variosDias ? "Las últimas novedades" : dias === 0 ? "Las novedades de hoy" : dias === 1 ? "Las novedades de ayer" : "Las últimas novedades";
+  $("#hoy-f").textContent = (variosDias ? fechaLarga(desde) + " y " : "") + fechaLarga(ult) + ` · ${hoyL.length} ${hoyL.length === 1 ? "hallazgo nuevo" : "hallazgos nuevos"}`;
   { const url = "ferroweb.com.ar",   // el sitio es interno de la redacción: al compartir se nombra solo Ferroweb
     btn = $("#hoy-wa"), msg = $("#hoy-wa-msg");
     const armar = () => {
       const P = el("div", "placa-n"); const cab = el("div", "pc"); const izq = el("div");
-      izq.append(el("span", "eti", "FERRO EN NÚMEROS"), el("h1", null, dias === 0 ? "Las novedades de hoy" : "Últimas novedades"), el("div", "f", fechaLarga(ult) + " · Hablemos de Ferro"));
+      izq.append(el("span", "eti", "FERRO EN NÚMEROS"), el("h1", null, dias === 0 && !variosDias ? "Las novedades de hoy" : "Últimas novedades"), el("div", "f", fechaLarga(ult) + " · Hablemos de Ferro"));
       const lg = document.querySelector(".fwlogo"); cab.append(izq); if (lg) { const im = el("img"); im.src = lg.src; cab.append(im); } P.append(cab);
       hoyL.slice(0, 3).forEach(n => { const c = el("div", "card"); const dd = (n.detalle || "").split(/(?<=\.)\s/)[0]; c.append(el("div", "t", n.titulo), el("div", "d", dd.length > 170 ? dd.slice(0, 167).replace(/\s\S*$/, "") + "…" : dd));
         if (n.datos && n.datos.length) { const t = el("div", "tiles"); n.datos.slice(0, 3).forEach(([l, v]) => { const x = el("div", "tile"); x.append(el("b", null, String(v).split(" · ")[0]), el("span", null, l + (String(v).includes(" · ") ? " · " + String(v).split(" · ").slice(1).join(" · ") : ""))); t.append(x); }); c.append(t); }
