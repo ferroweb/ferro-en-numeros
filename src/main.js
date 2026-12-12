@@ -9,7 +9,7 @@ import { iniciarCompartir } from "./components/compartir.js";
 
 const BASE = import.meta.env.BASE_URL + "data/";
 // Los archivos de data/ se mezclan en un solo objeto DATA. Para sumar un grupo de datos, agregarlo acá.
-const ARCHIVOS = ["tabla", "partidos", "jugadores", "hallazgos", "equipo", "proximo", "lab"];
+const ARCHIVOS = ["tabla", "partidos", "jugadores", "hallazgos", "equipo", "proximo", "lab", "mercado"];
 
 const leer = (nombre) => fetch(`${BASE}${nombre}.json`, { cache: "no-cache" })
   .then(r => { if (!r.ok) throw new Error(`${nombre}.json: ${r.status}`); return r.json(); });

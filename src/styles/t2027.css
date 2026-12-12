@@ -1,0 +1,72 @@
+/* Temporada que viene: DT nuevo y refuerzos. Solo variables de tokens.css (anda en tema claro y oscuro). */
+.t27-hero { display: grid; grid-template-columns: minmax(0, 260px) minmax(0, 1fr); gap: 18px; align-items: start; }
+.t27-hero > .t27-fuente { grid-column: 1 / -1; margin: 0; }
+.t27-fig { margin: 0; }
+.t27-fig figcaption { font-size: 12px; color: var(--muted); margin-top: 4px; }
+.t27-foto { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 10%; border-radius: 8px; border: 3px solid var(--verde); display: block; background: var(--chip); }
+#t27-dt-hero .t27-foto { aspect-ratio: 1 / 1; object-position: 52% 0; }
+.t27-eti { font-family: var(--mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--verde-txt); }
+.t27-nombre { font-family: var(--display); font-size: clamp(30px, 6vw, 46px) !important; font-weight: 900 !important; text-transform: uppercase; line-height: 1; margin: 4px 0 8px; }
+.t27-hero-txt p { margin: 0 0 8px; }
+.t27-ct { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.t27-ct li { font-size: 14.5px; }
+.t27-ct .nota { display: block; margin: 2px 0 0; font-size: 13px; color: var(--muted); }
+.t27-fuente { font-size: 12.5px !important; color: var(--muted); margin: 10px 0 0 !important; }
+.t27-una { display: inline-block; font-family: var(--mono); font-size: 10.5px; letter-spacing: .05em; text-transform: uppercase; border: 1px solid var(--warn); color: var(--warn); border-radius: 999px; padding: 1px 8px; vertical-align: 1px; }
+.t27-sub { color: var(--muted); font-size: 12.5px; }
+.t27-total { font-weight: 700; margin: 10px 0 4px; }
+.t27-linea { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.t27-linea li { display: grid; grid-template-columns: minmax(86px, auto) minmax(0, 1fr); gap: 10px; border-left: 4px solid var(--verde); background: var(--chip); padding: 7px 10px; border-radius: 0 6px 6px 0; font-size: 14.5px; }
+.t27-linea li b { display: block; }
+.t27-anio { font-family: var(--display); font-weight: 800; font-size: 19px; color: var(--verde-txt); line-height: 1.15; }
+#t27-ex-l li { grid-template-columns: minmax(0, 1fr); }
+.t27-estilo { display: grid; grid-template-columns: minmax(0, 300px) minmax(0, 1fr); gap: 18px; align-items: start; }
+.t27-cancha { width: 100%; height: auto; display: block; }
+.t27-pasto { fill: var(--verde); }
+.t27-raya { fill: none; stroke: var(--marcador-ink); stroke-opacity: .7; stroke-width: 2; }
+.t27-ficha { fill: var(--marcador-ink); stroke: var(--marcador); stroke-width: 3; }
+.t27-items { margin: 0 0 12px; padding-left: 18px; display: grid; gap: 6px; font-size: 14.5px; }
+.t27-cita { margin: 0; background: var(--marcador); color: var(--marcador-ink); border-radius: 8px; padding: 12px 14px; }
+.t27-cita p { margin: 0; font-size: 16px; line-height: 1.35; }
+.t27-cita footer { margin-top: 6px; font-family: var(--mono); font-size: 11.5px; letter-spacing: .04em; color: var(--marcador-dim); }
+.t27-citas { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 10px; }
+.t27-cita-fw { margin: 0; border-left: 4px solid var(--verde); padding: 4px 12px; }
+.t27-cita-fw .pv-h4 { margin: 0 0 4px; }
+.t27-cita-fw blockquote { margin: 0; font-size: 15px; line-height: 1.4; }
+#t27-hall { margin-block: 16px; }
+#t27-hall .t27-fuente { margin-top: 6px !important; }
+.t27-bar { margin: 10px 0; }
+.t27-bar-cab { display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; font-size: 14px; }
+.t27-bar-cab b { font-variant-numeric: tabular-nums; }
+.t27-bar-fondo { height: 14px; background: var(--chip); border-radius: 4px; margin-top: 4px; overflow: hidden; }
+.t27-bar-fondo.fina { height: 10px; margin-top: 3px; }
+.t27-bar-r { height: 100%; background: var(--verde); }
+.t27-bar.ferro .t27-bar-r, .t27-bar-r.b { background: var(--lin25); }
+.t27-lectura { font-weight: 600; margin: 12px 0 4px; }
+.t27-cruce { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.t27-cruce li { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; }
+.t27-cruce li > div:not(.cara-j) { flex: 1 1 200px; display: grid; gap: 3px; font-size: 14.5px; }
+.t27-cruce .t27-una { justify-self: start; }
+.t27-ladob { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 10px; }
+.t27-b { background: var(--chip); border-left: 5px solid var(--verde); border-radius: 0 8px 8px 0; padding: 10px 12px; }
+.t27-b > b { font-family: var(--display); font-weight: 800; text-transform: uppercase; font-size: 19px; color: var(--verde-txt); line-height: 1.1; }
+.t27-b p { margin: 4px 0 0; font-size: 14.5px; }
+#t27-altas { display: grid; gap: 16px; }
+.t27-mapa { width: 100%; max-width: 760px; display: block; border-radius: 6px; border: 3px solid var(--verde); }
+.t27-escala { display: flex; align-items: center; gap: 8px; max-width: 760px; font-size: 12.5px; color: var(--muted); margin: 6px 0 10px; }
+/* La escala reproduce los colores del mapa (que es una imagen), por eso no usa variables del tema. */
+.t27-escala i { flex: 1; height: 12px; border-radius: 3px; background: linear-gradient(90deg, #2a6e2e, #ffff78 25%, #ffd200 50%, #ff7800 75%, #d70000); }
+.t27-tercios { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.t27-tercios li { display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 10px; align-items: baseline; border-top: 1px solid var(--line); padding-top: 6px; font-size: 14.5px; }
+.t27-tercios b { font-family: var(--display); font-weight: 800; font-size: 24px; color: var(--verde-txt); }
+.t27-ley { display: flex; gap: 16px; flex-wrap: wrap; font-size: 13.5px; margin-bottom: 4px; }
+.t27-ley span::before { content: ""; display: inline-block; width: 12px; height: 12px; border-radius: 2px; margin-right: 6px; vertical-align: -1px; background: var(--verde); }
+.t27-ley span.b::before { background: var(--lin25); }
+.t27-cmp { border-top: 1px solid var(--line); padding: 7px 0; }
+.t27-cmp .a { color: var(--verde-txt); }
+.t27-cmp .b { color: var(--muted); }
+@media (max-width: 640px) {
+  .t27-hero, .t27-estilo { grid-template-columns: minmax(0, 1fr); }
+  .t27-hero .t27-foto, .t27-fig { max-width: 300px; }
+  .t27-linea li { grid-template-columns: minmax(64px, auto) minmax(0, 1fr); }
+}

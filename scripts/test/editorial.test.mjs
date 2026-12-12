@@ -2,7 +2,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { validarEditorial, resolverFwHistorial } from "../lib/editorial.mjs";
+import { validarEditorial, resolverFwHistorial, validarMercado } from "../lib/editorial.mjs";
 
 const base = () => JSON.parse(readFileSync(new URL("./fixtures/editorial-f33.json", import.meta.url), "utf8"));
 const errores = (d) => validarEditorial(d).errores;
@@ -66,4 +66,30 @@ test("cambiosDeTabla detecta partidos de otros equipos aunque Ferro no haya juga
   assert.deepEqual(cambiosDeTabla(antes, rev), []);
   assert.deepEqual(cambiosDeTabla(despues, rev), ["Godoy Cruz"]);
   assert.equal(cambiosDeTabla(despues, undefined).length, 2);
+});
+
+// ---------- mercado.json (temporada que viene) ----------
+
+test("mercado: el archivo publicado pasa el validador", () => {
+  const m = JSON.parse(readFileSync(new URL("../../public/data/mercado.json", import.meta.url), "utf8")).mercado;
+  const { errores } = validarMercado(m);
+  assert.deepEqual(errores, []);
+});
+
+test("mercado: detecta partidos que no cierran, tercios que no suman y «la verde»", () => {
+  const m = {
+    temporada: 2027,
+    dt: { nombre: "X", nacimiento: "1970-01-01", fuentes_llegada: ["a"], clubes: [{ club: "A", pj: 10, g: 5, e: 2, p: 2 }],
+      local_visitante: { fuente: "S", partidos: 10, local: { pj: 5, pts: 16 }, visitante: { pj: 5, pts: 3 } },
+      hallazgos: [{ tipo: "curiosidad", titulo: "Un dato de color largo", detalle: "Algo que pasó y que se cuenta bien", fuentes: ["una"] }],
+      lado_b: [{ titulo: "B", detalle: "x", una_fuente: true }] },
+    altas: [{ jugador: "J", llega_de: "C", fuentes: ["f"], texto: "llega a la verde", donde_juega: { tercios: [{ pct: 50 }, { pct: 40 }] } }],
+  };
+  const { errores, avisos } = validarMercado(m);
+  assert.ok(errores.some(e => e.includes("no da 10 partidos")));
+  assert.ok(errores.some(e => e.includes("más puntos que los posibles")));
+  assert.ok(errores.some(e => e.includes("una sola fuente, el aviso")));
+  assert.ok(errores.some(e => e.includes("no suman 100%")));
+  assert.ok(errores.some(e => e.includes("la verde")));
+  assert.ok(avisos.some(a => a.includes("una sola fuente")));
 });

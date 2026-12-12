@@ -1,0 +1,600 @@
+{
+  "mercado": {
+    "temporada": 2027,
+    "actualizado": "2026-12-12",
+    "dt": {
+      "nombre": "Pablo Lavallén",
+      "nacimiento": "1972-09-07",
+      "lugar": "Buenos Aires",
+      "foto": "img/t2027/lavallen.jpg",
+      "presentado": "2026-12-11",
+      "contrato_hasta": "diciembre de 2027",
+      "reemplaza_a": "Juan Manuel Sara",
+      "fuentes_llegada": [
+        "Solo Ascenso (11/12/2026)",
+        "TNT Sports (11/12/2026)",
+        "ICN Digital (12/12/2026)",
+        "Mundo Ascenso (11/12/2026)"
+      ],
+      "cuerpo_tecnico": [
+        {
+          "nombre": "Matías Cammareri",
+          "rol": "Ayudante de campo",
+          "dato": "Antes del fútbol fue jugador de hockey: jugó en Los Leones, la selección argentina, y estuvo en el Mundial 2006. En fútbol trabajó en los cuerpos técnicos de Ariel Holan y del propio Lavallén.",
+          "fuentes": [
+            "ESPN",
+            "Wikipedia"
+          ]
+        },
+        {
+          "nombre": "Emanuel Lillini",
+          "rol": "Preparador físico",
+          "dato": "",
+          "fuentes": [
+            "Solo Ascenso",
+            "ICN Digital"
+          ]
+        }
+      ],
+      "como_jugador": [
+        {
+          "anios": "1991-96",
+          "texto": "River: salió de sus inferiores. 78 partidos y 4 goles; ganó 3 torneos y la Libertadores 1996."
+        },
+        {
+          "anios": "1996-2001",
+          "texto": "Atlas (México): 160 partidos, el club donde más jugó."
+        },
+        {
+          "anios": "2002-06",
+          "texto": "Veracruz, Huracán, San Luis, Huracán de Tres Arroyos y Coyotes de Sonora."
+        },
+        {
+          "anios": "2007",
+          "texto": "Platense: ahí se retiró."
+        }
+      ],
+      "como_dt": [
+        {
+          "anios": "2013",
+          "texto": "Inferiores de River: campeón con la categoría 1998."
+        },
+        {
+          "anios": "2016-19",
+          "texto": "San Martín de San Juan, Atlético Tucumán, Belgrano y Colón, en Primera."
+        },
+        {
+          "anios": "2022-24",
+          "texto": "Olimpia (Honduras), Melgar (Perú), Sarmiento y The Strongest (Bolivia)."
+        },
+        {
+          "anios": "2025-26",
+          "texto": "Marathón (Honduras): jugó las dos últimas finales del torneo hondureño y perdió las dos."
+        }
+      ],
+      "clubes": [
+        {
+          "club": "San Martín (SJ)",
+          "pais": "Argentina",
+          "anios": "2016",
+          "pj": 27,
+          "g": 8,
+          "e": 9,
+          "p": 10,
+          "destacado": "Su primer club como DT en Primera"
+        },
+        {
+          "club": "Atlético Tucumán",
+          "pais": "Argentina",
+          "anios": "2016-17",
+          "pj": 24,
+          "g": 7,
+          "e": 5,
+          "p": 12,
+          "destacado": "Lo llevó a la fase de grupos de su primera Libertadores"
+        },
+        {
+          "club": "Belgrano",
+          "pais": "Argentina",
+          "anios": "2017-18",
+          "pj": 22,
+          "g": 8,
+          "e": 7,
+          "p": 7,
+          "destacado": ""
+        },
+        {
+          "club": "Colón",
+          "pais": "Argentina",
+          "anios": "2019",
+          "pj": 36,
+          "g": 14,
+          "e": 6,
+          "p": 16,
+          "destacado": "Finalista de la Sudamericana 2019"
+        },
+        {
+          "club": "Olimpia",
+          "pais": "Honduras",
+          "anios": "2022",
+          "pj": 20,
+          "g": 10,
+          "e": 3,
+          "p": 7,
+          "destacado": "Afuera en la semifinal del Clausura"
+        },
+        {
+          "club": "Melgar",
+          "pais": "Perú",
+          "anios": "2022-23",
+          "pj": 29,
+          "g": 14,
+          "e": 4,
+          "p": 11,
+          "destacado": "Semifinal de la Sudamericana y final del torneo peruano 2022"
+        },
+        {
+          "club": "Sarmiento",
+          "pais": "Argentina",
+          "anios": "2023",
+          "pj": 10,
+          "g": 2,
+          "e": 5,
+          "p": 3,
+          "destacado": ""
+        },
+        {
+          "club": "The Strongest",
+          "pais": "Bolivia",
+          "anios": "2024",
+          "pj": 15,
+          "g": 9,
+          "e": 2,
+          "p": 4,
+          "destacado": ""
+        },
+        {
+          "club": "Marathón",
+          "pais": "Honduras",
+          "anios": "2025-26",
+          "pj": 52,
+          "g": 24,
+          "e": 16,
+          "p": 12,
+          "destacado": "Finalista del Apertura 2025 y del Clausura 2026"
+        }
+      ],
+      "clubes_nota": "Partidos oficiales de Primera de cada país, con copas. Salen de Sofascore y Transfermarkt, que coinciden en los totales de cada club. La única diferencia con la prensa es chica: antes de Colón, El Litoral le daba 73 partidos con 24 triunfos, 22 empates y 27 derrotas; acá son 23, 21 y 29.",
+      "finales": [
+        {
+          "anio": 2019,
+          "club": "Colón",
+          "torneo": "Copa Sudamericana",
+          "como": "Final a partido único en Asunción: Colón 1-3 Independiente del Valle."
+        },
+        {
+          "anio": 2022,
+          "club": "Melgar",
+          "torneo": "Torneo peruano",
+          "como": "Alianza Lima ganó la final: Melgar 1-0 Alianza y Alianza 2-0 Melgar."
+        },
+        {
+          "anio": 2025,
+          "club": "Marathón",
+          "torneo": "Apertura de Honduras",
+          "como": "Olimpia ganó la final, que se jugó en enero de 2026: Marathón 2-2 Olimpia y Olimpia 1-0 Marathón."
+        },
+        {
+          "anio": 2026,
+          "club": "Marathón",
+          "torneo": "Clausura de Honduras",
+          "como": "Motagua ganó por penales (4-2), tras Marathón 1-1 Motagua y Motagua 0-0 Marathón."
+        }
+      ],
+      "estilo": {
+        "dibujo": "4-1-4-1",
+        "dibujo_nota": "Sofascore registra el 4-1-4-1 como su dibujo más repetido; Transfermarkt anota un 4-3-3 ofensivo.",
+        "items": [
+          "Línea de cuatro, un volante central de equilibrio y cuatro jugadores por delante: según el partido, se para 4-1-4-1 o 4-3-3.",
+          "Quiere la pelota y salir jugando desde atrás, aunque aclara: «cuando hay que meter un pelotazo cruzado también lo hacemos».",
+          "En Belgrano lo eligieron por su vocación ofensiva. En Honduras pedía «atacar con libertad para imprimir velocidad o pausa».",
+          "Lo flojo: sus ciclos son cortos. Ninguno pasó del año: el más largo, en Marathón, duró casi justo un año."
+        ],
+        "cita": {
+          "texto": "Yo no juego al pelotazo. Este es mi estilo y hoy no entró, pero siempre voy a jugar así y no lo voy a cambiar por un resultado.",
+          "quien": "Pablo Lavallén, en 2016, cuando dirigía a San Martín de San Juan (Diario de Cuyo)"
+        }
+      },
+      "local_visitante": {
+        "fuente": "Sofascore",
+        "una_fuente": true,
+        "partidos": 207,
+        "local": {
+          "pj": 106,
+          "pts": 198
+        },
+        "visitante": {
+          "pj": 101,
+          "pts": 102
+        },
+        "entretiempo": {
+          "perdia": 63,
+          "perdia_y_gano": 5,
+          "ganaba": 56,
+          "ganaba_y_perdio": 5
+        },
+        "nota": "Sofascore lista 232 de sus 235 partidos oficiales; 207 tienen resultado cargado y se pueden asignar a su equipo, y con esos se hace esta cuenta. Los resultados son a los 90 minutos: una serie que se definió por penales cuenta como empate."
+      },
+      "hallazgos": [
+        {
+          "tipo": "record",
+          "titulo": "Su primera vez como DT en el Ascenso",
+          "detalle": "Ferro es su primer equipo como DT en la Primera Nacional. Sus 9 clubes anteriores jugaban en la máxima categoría de su país.",
+          "fuentes": [
+            "Solo Ascenso",
+            "Vermouth Deportivo"
+          ]
+        },
+        {
+          "tipo": "curiosidad",
+          "titulo": "Cuatro finales como DT, ninguna vuelta",
+          "detalle": "Perdió las 4 finales que jugó: la Sudamericana 2019 con Colón, el torneo peruano 2022 con Melgar y las dos últimas de Honduras con Marathón, la de mayo de 2026 por penales.",
+          "fuentes": [
+            "ESPN",
+            "La Prensa (Honduras)",
+            "Deportes TVC"
+          ]
+        },
+        {
+          "tipo": "jugador",
+          "jugador": "Dening",
+          "titulo": "Ya dirigió a Dening",
+          "detalle": "Lo tuvo en San Martín de San Juan en 2016, cuando Dening llegaba desde Boca Unidos: según Sofascore estuvo en 23 partidos con él y fue titular en 21, casi siempre en dupla con Javier Toledo (Diario de Cuyo). Ojo: según Transfermarkt, su contrato con Ferro vence el 31/12/2026.",
+          "fuentes": [
+            "Sofascore",
+            "Diario de Cuyo"
+          ]
+        },
+        {
+          "tipo": "comparacion",
+          "titulo": "Independiente del Valle, su verdugo",
+          "detalle": "En la final de la Sudamericana 2019, en Asunción: Colón 1-3 Independiente del Valle. En la semifinal de 2022 eliminó a su Melgar por 6-0 en el global.",
+          "fuentes": [
+            "ESPN",
+            "Wikipedia"
+          ]
+        },
+        {
+          "tipo": "curiosidad",
+          "titulo": "Viene de otro verdolaga",
+          "detalle": "Marathón, su último club, también se viste de verde y a sus hinchas, en Honduras, les dicen «verdolagas».",
+          "fuentes": [
+            "Tiempo (Honduras)",
+            "La Prensa (Honduras)"
+          ]
+        },
+        {
+          "tipo": "curiosidad",
+          "titulo": "Nunca dirigió contra Ferro",
+          "detalle": "Entre los 232 partidos suyos como DT que lista Sofascore no hay ninguno contra el Verdolaga.",
+          "fuentes": [
+            "Sofascore"
+          ]
+        },
+        {
+          "tipo": "curiosidad",
+          "titulo": "Su ayudante viene del hockey",
+          "detalle": "Matías Cammareri, su ayudante de campo, jugó en Los Leones, la selección argentina de hockey, y estuvo en el Mundial 2006. Después pasó al fútbol, en los cuerpos técnicos de Ariel Holan y de Lavallén.",
+          "fuentes": [
+            "ESPN",
+            "Wikipedia"
+          ]
+        },
+        {
+          "tipo": "curiosidad",
+          "titulo": "En Melgar, todos los extranjeros eran argentinos",
+          "detalle": "Los cinco extranjeros de su plantel en Perú eran argentinos y titulares: Bernardo Cuesta, Bordacahar, Orzán, Pérez Guedes y Galeano. Los cinco jugaron en Porto Alegre la noche que eliminaron al Internacional.",
+          "fuentes": [
+            "Depor",
+            "El Comercio (Perú)"
+          ]
+        }
+      ],
+      "cruce": [
+        {
+          "jugador": "Dening",
+          "club": "San Martín de San Juan",
+          "anio": "2016",
+          "detalle": "23 partidos con él, 21 de titular.",
+          "una_fuente": true
+        },
+        {
+          "jugador": "Quiroga",
+          "club": "Sarmiento",
+          "anio": "2023",
+          "detalle": "10 partidos con él: 8 de titular y 2 entrando desde el banco. Estuvo en Ferro a préstamo desde Sarmiento en 2025.",
+          "una_fuente": true
+        },
+        {
+          "jugador": "Monetti",
+          "club": "Sarmiento",
+          "anio": "2023",
+          "detalle": "Coincidieron en el plantel: estuvo en el banco en 7 partidos con él, pero no jugó ninguno.",
+          "una_fuente": true
+        }
+      ],
+      "cruce_nota": "Cruzamos en Sofascore las formaciones de los 232 partidos suyos que lista ese sitio con todas las de Ferro desde 2023. Quedaron afuera 35 partidos suyos sin formación cargada (casi todos de Honduras, Perú y Bolivia) y 18 de Ferro.",
+      "lado_b": [
+        {
+          "titulo": "Compañero de Rafa Márquez",
+          "detalle": "En el Atlas de La Volpe jugó con Rafa Márquez la final del Verano 1999 de México. La perdió por penales (5-4) con Toluca, tras un 5-5 en el global.",
+          "una_fuente": false
+        },
+        {
+          "titulo": "La hazaña de Quito",
+          "detalle": "Libertadores 2017: su Atlético Tucumán pasó de fase por 3-2 en el global. En Quito llegó tarde y jugó con camisetas de la Sub-20 argentina: El Nacional 0-1 Atlético Tucumán.",
+          "una_fuente": false
+        },
+        {
+          "titulo": "La hazaña de Porto Alegre",
+          "detalle": "En 2022, su Melgar eliminó al Internacional por penales (3-1) en el Beira-Rio, tras dos 0-0, y llegó a la semifinal de la Sudamericana.",
+          "una_fuente": false
+        },
+        {
+          "titulo": "Hincha de River, debut en la Bombonera",
+          "detalle": "Su primer partido como DT de Belgrano fue Boca 4-0 Belgrano, el 29/10/2017. Dos años después dijo que nunca dirigiría a Boca.",
+          "una_fuente": false
+        },
+        {
+          "titulo": "Vueltas de la vida",
+          "detalle": "En 2016 Racing lo sondeó para reemplazar a Facundo Sava y él se quedó en San Martín. En 2023 fue Sava el que lo reemplazó a él en Sarmiento.",
+          "una_fuente": true,
+          "aviso": "Lo del sondeo de Racing sale solo de Diario de Cuyo."
+        },
+        {
+          "titulo": "Un hijo mexicano",
+          "detalle": "Su hijo Federico nació en México, hizo inferiores en River y en 2017 se fue al Atlas, el club donde su padre es ídolo.",
+          "una_fuente": true,
+          "aviso": "Sale solo de La Página Millonaria, en dos notas."
+        },
+        {
+          "titulo": "Una final con tormenta",
+          "detalle": "La final de la Sudamericana 2019 se frenó por el temporal. En Asunción había más de 44 mil personas, la gran mayoría de Colón.",
+          "una_fuente": false
+        }
+      ],
+      "excompaneros": {
+        "intro": "En la nota con Ferroweb contó que vio al Ferro de los 80 y que sus compañeros salidos de Ferro le hablaban de «la buena escuela que fue Ferro». Nombró a tres:",
+        "lista": [
+          {
+            "nombre": "Roberto «Ratón» Ayala",
+            "ferro": "76 partidos y 1 gol en Ferro, entre 1992 y 1994"
+          },
+          {
+            "nombre": "Germán «Mono» Burgos",
+            "ferro": "104 partidos en el arco de Ferro, entre 1989 y 1994"
+          },
+          {
+            "nombre": "Óscar Acosta",
+            "ferro": "238 partidos y 39 goles en Ferro: debutó en 1982 y jugó el último en 2001"
+          }
+        ],
+        "fuentes": [
+          "Ferroweb (nota del 11/12/2026)",
+          "LaFerropedia"
+        ]
+      },
+      "ferroweb": {
+        "titulo": "Nota a Pablo Lavallén, nuevo DT de Ferro",
+        "fecha": "2026-12-11",
+        "url": "https://www.youtube.com/watch?v=W-mpQIoFFt8",
+        "citas": [
+          {
+            "tema": "Cómo llega",
+            "texto": "El fútbol tiene una cuotita de azar, pero yo creo, por sobre todas las cosas, que el trabajo te lleva a los lugares donde vos querés estar."
+          },
+          {
+            "tema": "Qué es Ferro",
+            "texto": "Ferro es un club que no merece estar en esta categoría. El fútbol no es de merecimientos sino de realidades: hoy está en Primera Nacional, con una estructura de un equipo de Primera, tranquilamente."
+          },
+          {
+            "tema": "Por qué aceptó",
+            "texto": "Desde 2022 hasta 2026, el 95% del tiempo estuve afuera. Quería reinsertarme en el fútbol argentino, y también era una prioridad dirigir en Buenos Aires por una cuestión familiar."
+          },
+          {
+            "tema": "Lo que se viene",
+            "texto": "Sabemos que vamos a ir a jugar a canchas difíciles, incómodas, a llegar a un vestuario diminuto, a la presión de la gente, al calor. Eso ya lo vivimos en nuestra última experiencia."
+          },
+          {
+            "tema": "El arbitraje",
+            "texto": "Me comí una suspensión grande, de seis fechas. No te digo que me voy a inmolar para que el VAR llegue a la Primera Nacional, pero trataremos de exigir que el fútbol sea transparente."
+          },
+          {
+            "tema": "El objetivo",
+            "texto": "Si eso va coronado con un ascenso, sería muy bueno, no solamente para Ferro, sino también para mí."
+          }
+        ]
+      },
+      "clubes_total_nota": "Nunca salió campeón como DT de Primera."
+    },
+    "altas": [
+      {
+        "jugador": "Burruchaga",
+        "nombre": "Mauro Burruchaga",
+        "foto": "img/t2027/burruchaga.jpg",
+        "foto_credito": "@FerroOficial",
+        "mapa": "img/t2027/burruchaga-mapa.jpg",
+        "puesto": "Volante central",
+        "pie": "zurdo",
+        "nacimiento": "1998-06-27",
+        "llega_de": "Deportivo Morón",
+        "condicion": "libre",
+        "contrato_hasta": "31/12/2027",
+        "fecha": "2026-12-12",
+        "fuentes": [
+          "Ferro (sitio oficial, 12/12/2026)",
+          "Mundo Ascenso (12/12/2026)",
+          "Solo Ascenso (12/12/2026)"
+        ],
+        "intro": "Es el primer refuerzo para 2027, el primero desde que llegó Lavallén. Es hijo de Jorge Burruchaga, campeón del mundo en México 86.",
+        "segun_club": "Según el club, en su última temporada con Morón jugó 38 partidos y metió 2 goles.",
+        "trayectoria": [
+          {
+            "anios": "Inferiores",
+            "texto": "River. Llegó a la Reserva en 2015 y con Gallardo jugó amistosos en 2016.",
+            "una_fuente": true
+          },
+          {
+            "anios": "2018-20",
+            "texto": "Chievo (Italia): debut oficial en la Copa Italia ante Cagliari y un partido en la Serie A, Frosinone 0-0 Chievo."
+          },
+          {
+            "anios": "2020-22",
+            "texto": "Uruguay: Deportivo Maldonado, donde no llegó a debutar, y Albion, donde jugó en 2022."
+          },
+          {
+            "anios": "2023",
+            "texto": "Arsenal: 6 partidos, todos entrando desde el banco."
+          },
+          {
+            "anios": "2025-26",
+            "texto": "Deportivo Morón. En 2026 fue titular en 34 de sus 36 partidos de la Primera Nacional."
+          }
+        ],
+        "kpis_fuente": "Sofascore · Primera Nacional 2026",
+        "kpis": [
+          {
+            "v": "36",
+            "l": "partidos en la Primera Nacional (34 de titular)"
+          },
+          {
+            "v": "2.796'",
+            "l": "minutos jugados"
+          },
+          {
+            "v": "1",
+            "l": "gol en la Primera Nacional"
+          },
+          {
+            "v": "52%",
+            "l": "duelos ganados: 352 de 677"
+          },
+          {
+            "v": "57%",
+            "l": "duelos aéreos ganados: 99 de 174"
+          },
+          {
+            "v": "489",
+            "l": "pelotas recuperadas"
+          },
+          {
+            "v": "76%",
+            "l": "pases buenos: 1.012 de 1.324"
+          },
+          {
+            "v": "11",
+            "l": "amarillas en la Primera Nacional"
+          }
+        ],
+        "donde_juega": {
+          "acciones": 2502,
+          "partidos": 35,
+          "tercios": [
+            {
+              "pct": 68,
+              "texto": "de sus 2.502 acciones fue en el tercio del medio de la cancha"
+            },
+            {
+              "pct": 23,
+              "texto": "en el tercio propio, cerca de su arco"
+            },
+            {
+              "pct": 9,
+              "texto": "en el tercio de ataque, cerca del arco rival"
+            }
+          ],
+          "mitad_propia": 61
+        },
+        "contexto": {
+          "titulo": "Morón en la Zona A (18 equipos) · por partido, fechas 1 a 36",
+          "fuente": "Ateneaid",
+          "items": [
+            {
+              "puesto": "1°",
+              "texto": "en presión: al rival lo dejó dar solo 7,94 pases por cada acción defensiva de Morón, el menor de los 18 (Ferro: 8,56, 4°)"
+            },
+            {
+              "puesto": "1°",
+              "texto": "en recuperaciones en campo rival: 18,4 por partido (Ferro: 17,8, 4°)"
+            },
+            {
+              "puesto": "2°",
+              "texto": "en recuperaciones totales: 85,7 por partido (Ferro: 84,0, 5°)"
+            }
+          ]
+        },
+        "vs_ferro": [
+          {
+            "fecha": 4,
+            "minutos": 60
+          },
+          {
+            "fecha": 22,
+            "minutos": 90
+          }
+        ],
+        "comparacion": {
+          "con": "Obradovich",
+          "fuente": "Sofascore · Primera Nacional 2026",
+          "minutos": {
+            "Burruchaga": 2796,
+            "Obradovich": 2916
+          },
+          "filas": [
+            {
+              "m": "Recuperaciones cada 90'",
+              "a": 15.7,
+              "b": 11.9
+            },
+            {
+              "m": "Duelos ganados cada 90'",
+              "a": 11.3,
+              "b": 10.4
+            },
+            {
+              "m": "% de duelos ganados",
+              "a": 52,
+              "b": 59,
+              "pct": true
+            },
+            {
+              "m": "Pases cada 90'",
+              "a": 42.6,
+              "b": 38.5
+            },
+            {
+              "m": "% de pases buenos",
+              "a": 76,
+              "b": 81,
+              "pct": true
+            },
+            {
+              "m": "Duelos aéreos ganados cada 90'",
+              "a": 3.2,
+              "b": 1.1
+            },
+            {
+              "m": "Faltas cada 90' (menos es mejor)",
+              "a": 2.6,
+              "b": 1.4,
+              "menos_mejor": true
+            }
+          ],
+          "lectura": "Burruchaga recupera más y gana casi el triple de duelos aéreos; Obradovich gana un mayor porcentaje de sus duelos, tiene mejor porcentaje de pases y hace menos faltas."
+        },
+        "kpis_una_fuente": true
+      }
+    ],
+    "bajas": []
+  }
+}

@@ -9,6 +9,7 @@ import rivalesHtml from "./rivales.html?raw";
 import herramientasHtml from "./herramientas.html?raw";
 import comunidadHtml from "./comunidad.html?raw";
 import datosHtml from "./datos.html?raw";
+import t2027Html from "./t2027.html?raw";
 
 import inicio from "../features/inicio.js";
 import partido from "../features/partido.js";
@@ -21,9 +22,11 @@ import rivales from "../features/rivales.js";
 import asistente from "../features/asistente.js";
 import redaccion from "../features/redaccion.js";
 import efemerides from "../features/efemerides.js";
+import t2027 from "../features/t2027.js";
 
 export const GRUPOS = [
   { id: "inicio", nav: "Inicio", icono: "🏠", html: inicioHtml },
+  { id: "t2027", nav: "Temporada 2027", icono: "🔜", html: t2027Html },
   { id: "partido", nav: "Próximo partido", icono: "⚽", html: partidoHtml },
   { id: "equipo", nav: "El equipo", icono: "📈", html: equipoHtml },
   { id: "jugadores", nav: "Jugadores", icono: "👟", html: jugadoresHtml },
@@ -34,4 +37,4 @@ export const GRUPOS = [
 ];
 
 // Módulos que dibujan el contenido. init() corre una vez; onShow(grupo, pagina, param) cada vez que cambia la ruta.
-export const FEATURES = [inicio, partido, temporada, jugadores, rivales, hallazgos, laboratorio, prode, asistente, redaccion, efemerides];
+export const FEATURES = [inicio, partido, temporada, jugadores, rivales, hallazgos, laboratorio, prode, asistente, redaccion, efemerides, t2027];

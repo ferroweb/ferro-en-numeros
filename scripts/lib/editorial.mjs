@@ -138,3 +138,46 @@ export function validarEditorial(d) {
   if (!d.lab?.cronicas) aviso("lab.cronicas: falta el termómetro de crónicas");
   return { errores, avisos };
 }
+
+// ---------- temporada que viene: DT nuevo, altas y bajas (public/data/mercado.json) ----------
+// Lo carga una persona o Claude. Las cuentas (porcentajes, edades, totales) las hace el sitio: acá se pide que
+// los números crudos cierren y que cada cosa diga de dónde sale.
+export function validarMercado(m) {
+  const errores = [], avisos = [];
+  const err = (x) => errores.push(x), aviso = (x) => avisos.push(x);
+  if (!m) return { errores: ["mercado: falta el bloque «mercado»"], avisos };
+  if (!Number.isInteger(m.temporada)) err("mercado: falta la temporada");
+  const dt = m.dt;
+  if (dt) {
+    if (!esTexto(dt.nombre) || !/^\d{4}-\d{2}-\d{2}$/.test(dt.nacimiento ?? "")) err("mercado.dt: falta nombre o nacimiento (AAAA-MM-DD)");
+    if (!(dt.fuentes_llegada ?? []).length) err("mercado.dt: la llegada no dice de dónde sale");
+    for (const c of dt.clubes ?? []) {
+      if (![c.pj, c.g, c.e, c.p].every(Number.isInteger)) err(`mercado.dt.clubes ${c.club}: pj, g, e y p tienen que ser enteros`);
+      else if (c.g + c.e + c.p !== c.pj) err(`mercado.dt.clubes ${c.club}: ${c.g}+${c.e}+${c.p} no da ${c.pj} partidos`);
+    }
+    const lv = dt.local_visitante;
+    if (lv) {
+      if (lv.local.pj + lv.visitante.pj !== lv.partidos) err("mercado.dt.local_visitante: local + visitante no da el total de partidos");
+      for (const k of ["local", "visitante"]) if (lv[k].pts > lv[k].pj * 3) err(`mercado.dt.local_visitante.${k}: más puntos que los posibles`);
+      if (!esTexto(lv.fuente)) err("mercado.dt.local_visitante: falta la fuente");
+    }
+    for (const h of dt.hallazgos ?? []) {
+      if (!TIPOS.includes(h.tipo)) err(`mercado.dt.hallazgos «${h.titulo}»: tipo «${h.tipo}» inválido`);
+      if (!esTexto(h.titulo, 10) || !esTexto(h.detalle, 20)) err(`mercado.dt.hallazgos: falta título o detalle («${h.titulo ?? "?"}»)`);
+      if (!(h.fuentes ?? []).length) err(`mercado.dt.hallazgos «${h.titulo}»: sin fuentes`);
+      else if (h.fuentes.length < 2) aviso(`mercado.dt.hallazgos «${h.titulo}»: tiene una sola fuente`);
+    }
+    for (const b of dt.lado_b ?? []) if (b.una_fuente && !esTexto(b.aviso)) err(`mercado.dt.lado_b «${b.titulo}»: si tiene una sola fuente, el aviso tiene que decir cuál`);
+    if (dt.ferroweb && !/^https:\/\//.test(dt.ferroweb.url ?? "")) err("mercado.dt.ferroweb: falta el link a la nota");
+    if (/la verde/i.test(JSON.stringify(dt))) err("mercado.dt: dice «la verde»; al club se lo llama el Verdolaga, Ferro, Oeste o el equipo de Caballito");
+  }
+  for (const a of m.altas ?? []) {
+    if (!esTexto(a.jugador) || !esTexto(a.llega_de)) err("mercado.altas: falta jugador o club de origen");
+    if (!(a.fuentes ?? []).length) err(`mercado.altas ${a.jugador}: la llegada no dice de dónde sale`);
+    for (const f of a.comparacion?.filas ?? []) if (!esNum(f.a) || !esNum(f.b)) err(`mercado.altas ${a.jugador}: la fila «${f.m}» no tiene los dos números`);
+    const t = a.donde_juega?.tercios;
+    if (t && t.reduce((s, x) => s + x.pct, 0) !== 100) err(`mercado.altas ${a.jugador}: los tercios del mapa no suman 100%`);
+    if (/la verde/i.test(JSON.stringify(a))) err(`mercado.altas ${a.jugador}: dice «la verde»`);
+  }
+  return { errores, avisos };
+}
