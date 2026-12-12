@@ -238,7 +238,20 @@
 {
 "id": 7948,
 "titulo": "El Ciruja, héroe en el último minuto",
-"texto": "Adolfino Cañete abrió el marcador, empató Sarmiento y en el último minuto apareció Oscar Garré: 2-1 en Caballito."
+"texto": "Adolfino Cañete abrió el marcador, empató Sarmiento y en el último minuto apareció Oscar Garré: 2-1 en Caballito.",
+"desarrollo": [
+"El Verdolaga cerraba el 82 con el Nacional en la vitrina, ganado sin perder un solo partido y después de vencer a Quilmes en la final. El Metropolitano, el segundo torneo del año, se le hacía bastante más largo. Lo jugaban 19 equipos a dos ruedas, y antes de la fecha 29 Ferro venía de un 0-0 con Independiente en Caballito y una derrota 2-0 con Estudiantes, y encima después le tocó fecha libre.",
+"El domingo 12 de diciembre recibió a Sarmiento de Junín. Cañete abrió la cuenta, Sarmiento consiguió la igualdad y el 1-1 duró hasta el último minuto, cuando el gol del triunfo lo metió Oscar Garré, que jugaba de lateral izquierdo. Fueron dos puntos más para Oeste.",
+"Al final del Metro, Ferro sumó 37 puntos en 36 partidos (ganó 11, empató 15 y perdió 10), lejos de los 54 de Estudiantes, que salió campeón. A Sarmiento le fue mucho peor. Terminó último, con 24 puntos, y se fue a la B junto con Quilmes."
+],
+"fuentes": [
+{"nombre": "Fútbol Argentino: Crónicas y Estadísticas, 1982 (ficha de la fecha 29 y tabla final del Metropolitano)", "url": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1982.pdf"},
+{"nombre": "RSSSF: Argentina 1982 (Nacional, resultados por fecha y tabla del Metropolitano)", "url": "https://rsssf.org/tablesa/arg82.html"},
+{"nombre": "Wikipedia (en): 1982 Argentine Primera División", "url": "https://en.wikipedia.org/wiki/1982_Argentine_Primera_Divisi%C3%B3n"},
+{"nombre": "Wikipedia (es): Campeonato de Primera División 1982 (Argentina)", "url": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1982_(Argentina)"},
+{"nombre": "Historia de Independiente: Metropolitano 1982, subcampeón (fichas por fecha)", "url": "https://historiadeindependiente.blogspot.com/2016/02/metropolitano-1982-subcampeon.html"},
+{"nombre": "LaFerropedia: 1982, la reacción del Ciruja", "url": "https://laferropedia.com/1982-la-reaccion-del-ciruja/"}
+]
 }
 ],
 "12-13": [
