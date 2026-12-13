@@ -258,7 +258,26 @@
 {
 "id": 7977,
 "titulo": "Rumbo a la final del Nacional 81",
-"texto": "Después del 2-1 en Liniers, 1-1 con Vélez en la vuelta de semis con gol de Carlos Arregui. Ferro se metía en la final. El rival: River."
+"texto": "Después del 2-1 en Liniers, Ferro empató 1-1 con Vélez la vuelta de semis, con gol de Carlos Arregui, y se metió en la final contra River.",
+"desarrollo": [
+"En las semis del Nacional 81 esperaba Vélez, que venía de dejar afuera a Boca: perdió 2-1 la ida de visitante y lo dio vuelta con un 3-1 en su cancha. Enfrente tenía al Ferro de Griguol, que había ganado su zona y venía de pasar a Gimnasia y Esgrima de Jujuy.",
+"La ida se jugó el 9 de diciembre en la cancha de Vélez y el Verdolaga se volvió con un 2-1 abajo del brazo. Cuatro días después, el 13, la serie se cerró con la gente de Ferro y el 1-1 alcanzó para ganarla 3-2 en el global. Oeste estaba en la final.",
+"Ese mismo 13, River pasó a Independiente sin ganarle ningún partido: 1-1 de visitante, 0-0 en su cancha y adentro por el gol de afuera. Ferro lo conocía bien, porque en la zona le había ganado las dos veces, 1-0 afuera y 2-1 en casa. En la final la cosa se dio vuelta y fueron dos 1-0 para el River de Di Stéfano.",
+"La revancha con River llegó tres años más tarde, en otra final de Nacional, y esa vez la copa fue para el equipo de Caballito."
+],
+"fuentes": [
+{ "nombre": "RSSSF: Argentina 1981 (Nacional, resultados por ronda y ficha de la final)", "url": "https://rsssf.org/tablesa/arg81.html" },
+{ "nombre": "RSSSF: Ferro Carril Oeste vs. Vélez Sarsfield, historial", "url": "https://rsssf.org/tablesf/ferrovelez.html" },
+{ "nombre": "Wikipedia (en): 1981 Argentine Primera División", "url": "https://en.wikipedia.org/wiki/1981_Argentine_Primera_Divisi%C3%B3n" },
+{ "nombre": "Wikipedia (en): 1981 Campeonato Nacional finals", "url": "https://en.wikipedia.org/wiki/1981_Campeonato_Nacional_finals" },
+{ "nombre": "Wikipedia (es): Campeonato Nacional 1981 (Argentina)", "url": "https://es.wikipedia.org/wiki/Campeonato_Nacional_1981_(Argentina)" },
+{ "nombre": "El Gráfico: A 35 años del título que consiguió Alfredo Di Stéfano como técnico de River", "url": "https://www.elgrafico.com.ar/articulo/memoria-emotiva/17789/a-35-anios-del-titulo-que-consiguio-alfredo-di-stefano-como-tecnico-de-river" },
+{ "nombre": "VAVEL: Un River-Ferro para la historia, la final del Nacional ´81 (27/07/2014)", "url": "https://www.vavel.com/ar/futbol-argentino/2014/07/27/riverplate/373423.html" },
+{ "nombre": "EME-TRES: El Ferro de Griguol (11/05/2021)", "url": "https://eme-tres.blogspot.com/2021/05/el-ferro-de-griguol.html" },
+{ "nombre": "Fútbol Argentino: Crónicas y Estadísticas 1981 (historical-lineups)", "url": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1981.pdf" },
+{ "nombre": "Wikipedia (en): 1984 Argentine Primera División", "url": "https://en.wikipedia.org/wiki/1984_Argentine_Primera_Divisi%C3%B3n" },
+{ "nombre": "LaFerropedia: 1981, Vélez afuera, Ferro a la final", "url": "https://laferropedia.com/1981-velez-afuera-ferro-a-la-final/" }
+]
 }
 ],
 "12-14": [
