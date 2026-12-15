@@ -311,7 +311,38 @@
 {
 "id": 8010,
 "titulo": "Seis goles en dos partidos",
-"texto": "Después del 3-0 a Colón, 3-1 a Almirante Brown con goles de Marcelo Moreno, Vidal y Aimonetti. Segunda fecha del Reclasificatorio y el ascenso ya se veía cerca."
+"texto": "Después del 3-0 a Colón, 3-1 a Almirante Brown con goles de Marcelo Moreno, Vidal y Aimonetti. Segunda fecha del Reclasificatorio y, con ese triunfo, el ascenso quedó asegurado.",
+"desarrollo": [
+"En 1970 Ferro jugaba en la B. Los dos lugares que quedaban en Primera para el año siguiente se repartieron en un cuadrangular de tres fechas, todos contra todos y en cancha neutral: de arriba venían Colón y Quilmes; de abajo, el Verdolaga y Almirante Brown.",
+"El equipo de Caballito pegó primero, con un 3-0 a Colón. En la segunda fecha le tocó Almirante y fue 3-1, mientras Quilmes y Colón empataban 1-1. Ahí se terminó la discusión: Ferro tenía 4 puntos de 4, y como de los otros tres solo Quilmes podía superarlo, el lugar en Primera ya era suyo.",
+"En la última, ya con el ascenso en el bolsillo, le hizo cuatro a Quilmes. Oeste cerró el cuadrangular con los tres partidos ganados, 10 goles a favor y uno solo en contra. Colón le ganó 5-2 a Almirante, que siguió en la B, y terminó con los mismos 3 puntos que Quilmes pero con mejor diferencia de gol (0 contra -3): Colón se quedó en Primera y Quilmes se fue al descenso."
+],
+"fuentes": [
+{
+"nombre": "RSSSF: Argentina Second Level 1970 (Primera B y Reclasificatorio: resultados y tabla)",
+"url": "https://rsssf.org/tablesa/arg2-70.html"
+},
+{
+"nombre": "RSSSF: Argentina First Level 1970 (Reclasificatorio de Primera)",
+"url": "https://rsssf.org/tablesa/arg70.html"
+},
+{
+"nombre": "Wikipedia (en): 1970 Argentine Primera División (Reclasificatorio, tabla final)",
+"url": "https://en.wikipedia.org/wiki/1970_Argentine_Primera_Divisi%C3%B3n"
+},
+{
+"nombre": "El Litoral (Santa Fe), 14/2/2024: historial Colón-Almirante Brown",
+"url": "https://www.ellitoral.com/actualidad-sabalera/colon-almirante-brown-historial-goleada-inolvidable-batman-buttice_0_YKpgH35eAe.amp.html"
+},
+{
+"nombre": "El Litoral (Santa Fe), 9/3/2025: Colón, Monzón y el Reclasificatorio de 1970",
+"url": "https://www.ellitoral.com/actualidad-sabalera/monzon-boxeo-colon-leyenda-almirantebrown-reclasificatorio-ascenso-primeranacional_0_NtWjMKn4pg.amp.html"
+},
+{
+"nombre": "Fútbol Argentino 1970 (anuario, historical-lineups.com): Reclasificatorio, 2.ª etapa",
+"url": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1970.pdf"
+}
+]
 }
 ],
 "12-16": [
