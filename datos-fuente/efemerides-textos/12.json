@@ -349,7 +349,21 @@
 {
 "id": 8044,
 "titulo": "El campeón del mundo frena al campeón",
-"texto": "Independiente volvió de Tokio campeón intercontinental y le sacó un 0-0 a Ferro, que a una fecha del final vio muy lejos el Metropolitano 84."
+"texto": "Independiente volvió de Tokio campeón intercontinental y le sacó un 0-0 a Ferro en la penúltima fecha del Metropolitano 84. Argentinos también empató, y el título se definió en la última.",
+"desarrollo": [
+"Diciembre de 1984 encontró a Ferro con el Nacional de ese año ya ganado y metido en otra pelea larga: el Metropolitano, 19 equipos y 38 fechas, que lo tenía mano a mano con Argentinos Juniors. El equipo de Griguol se armaba de atrás para adelante: al final del torneo le habían hecho 18 goles en 36 partidos, la defensa menos vencida de los 19.",
+"En la fecha 37, la penúltima, el Verdolaga recibió a Independiente. El Rojo había ganado la Intercontinental una semana antes, el 9 de diciembre en Tokio, con un gol de Percudani a los seis minutos para el 1-0 sobre Liverpool. Volvió de Japón y le sacó a Ferro un 0-0 que dolió más de lo que dice el resultado, porque ese mismo domingo Argentinos no pasó del 2-2 en su visita a Unión.",
+"Así se llegó a la última: 49 puntos cada uno, con Argentinos adelante por diferencia de gol (+32 contra +28). El 23 de diciembre Oeste empató 1-1 de visitante ante Estudiantes, y Argentinos le ganó 1-0 a Temperley con un penal de Olguín. Fijate el detalle: ese partido se jugó en la cancha de Ferro. El título quedó para Argentinos con 51 puntos, uno más que el Verdolaga."
+],
+"fuentes": [
+{"nombre": "RSSSF: Argentina 1984 (Metropolitano: resultados por fecha y tabla final; Nacional)", "url": "https://rsssf.org/tablesa/arg84.html"},
+{"nombre": "Wikipedia (en): 1984 Argentine Primera División (tabla final del Metropolitano y campeones)", "url": "https://en.wikipedia.org/wiki/1984_Argentine_Primera_Divisi%C3%B3n"},
+{"nombre": "footballdatabase.eu: Ferro 0-0 Independiente, 16/12/1984 (fecha 37 y tabla)", "url": "https://www.footballdatabase.eu/en/match/overview/2138434-ferro_carril_oeste-independiente"},
+{"nombre": "El Gráfico: «1984. ¡Argentinos campeón!» (la última fecha)", "url": "https://www.elgrafico.com.ar/articulo/las-cronicas-de-el-grafico/35604/1984-¡argentinos-campeon!"},
+{"nombre": "El Gráfico: «Ferro 1984» (el Nacional con Griguol)", "url": "https://www.elgrafico.com.ar/articulo/%C2%A1habla-memoria!/2577/ferro-1984"},
+{"nombre": "Wikipedia (en): 1984 Intercontinental Cup", "url": "https://en.wikipedia.org/wiki/1984_Intercontinental_Cup"},
+{"nombre": "RSSSF: Intercontinental Club Cup 1984", "url": "https://rsssf.org/tablest/toyota84.html"}
+]
 }
 ],
 "12-17": [
