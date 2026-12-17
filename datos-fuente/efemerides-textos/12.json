@@ -370,7 +370,20 @@
 {
 "id": 8060,
 "titulo": "Dos goles en dos minutos",
-"texto": "De vuelta en Primera, 1-1 con All Boys en Floresta: Palito Brandoni a los 86 y Ricardo Rodríguez un minuto después."
+"texto": "De vuelta en Primera, por el Nacional 78, 1-1 de visitante con All Boys: Palito Brandoni lo ganaba a los 86 y Ricardo Rodríguez lo empató un minuto después.",
+"desarrollo": [
+"El 77 terminó con el Verdolaga último en el Metropolitano, 23.º de 23, y con el descenso a la B. El castigo duró un año: en 1978 salió campeón de la B, y entre noviembre y diciembre jugó además el Nacional.",
+"Le tocó la Zona A: ocho equipos, catorce fechas, y solo los dos primeros pasaban a cuartos de final. Con All Boys ya se había visto la cara el 22 de noviembre y le había ganado 1-0. La revancha fue el 17 de diciembre, por la fecha 13, de visitante. Iba 0-0 hasta que a los 86 apareció Palito Brandoni para poner adelante a Ferro. Un minuto le duró la ventaja: a los 87, Ricardo Rodríguez lo empató para All Boys.",
+"Tres días después, el 20 de diciembre, Ferro cerró la zona con un 4-1 a Estudiantes de La Plata en la cancha de Vélez. Terminó quinto, con 15 puntos en 14 partidos (6 ganados, 3 empatados y 5 perdidos), cuatro menos que Racing, el segundo; Talleres ganó la zona con 21. All Boys quedó séptimo de ocho, con 10."
+],
+"fuentes": [
+{ "nombre": "LaFerropedia: «1978 // Dos goles en el final» (nota original)", "url": "https://laferropedia.com/1978-dos-goles-en-el-final/" },
+{ "nombre": "Fútbol Argentino 1978 (anuario de AFA, historical-lineups.com): Nacional, Zona A, fechas 6, 13 y 14 y tabla final", "url": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1978.pdf" },
+{ "nombre": "RSSSF: Argentina 1978 (Nacional, Zona A: resultados por fecha y tabla)", "url": "https://rsssf.org/tablesa/arg78.html" },
+{ "nombre": "RSSSF: Argentina 1977 (Metropolitano, tabla final)", "url": "https://rsssf.org/tablesa/arg77.html" },
+{ "nombre": "RSSSF: Argentina Second Level 1978 (Primera B, campeón)", "url": "https://rsssf.org/tablesa/arg2-78.html" },
+{ "nombre": "Wikipedia (en): Ferro Carril Oeste (descenso de 1977 y título de la B en 1978)", "url": "https://en.wikipedia.org/wiki/Ferrocarril_Oeste" }
+]
 }
 ],
 "12-18": [
