@@ -390,7 +390,21 @@
 {
 "id": 8064,
 "titulo": "El último de Papelito",
-"texto": "Después de 305 partidos y 45 goles, Claudio Crocco se despidió en un 0-0 con Gimnasia. Ganó el ascenso del 78 y fue bicampeón con Timoteo."
+"texto": "Papelito Crocco se despidió del Verdolaga con un 0-0 ante Gimnasia. Se fue con 305 partidos y 45 goles en el lomo, el ascenso del 78 y los dos títulos con Timoteo.",
+"desarrollo": [
+"El 85/86 fue un torneo largo, de julio a abril, con 19 equipos y 36 partidos para cada uno. Papelito Crocco, porteño del 58, había debutado en Ferro en 1975 y ya tenía en la vitrina la B del 78 y los dos títulos de Primera, el del 82 y el del 84.",
+"El final del 85 fue de todo un poco. Por la fecha 21, Ferro le ganó 7-1 a Racing de Córdoba en casa; dos fechas después perdió 2-0 de local con Vélez. El 18 de diciembre, por la fecha 24, fue de visitante a Gimnasia y nadie la pudo meter: 0-0. Fue el último partido de Crocco con la camiseta verde.",
+"Cuando el torneo volvió en enero, con un 1-0 a Deportivo Español, él ya no estaba en el equipo, y en el 86 apareció en Platense. Oeste terminó sexto con 40 puntos, 16 menos que River, el campeón, y se metió en la Liguilla Pre-Libertadores, donde llegó hasta la semifinal y lo dejó afuera Newell's."
+],
+"fuentes": [
+{"nombre": "LaFerropedia: «1985 // El último Papelito» (nota original)", "url": "https://laferropedia.com/1985-el-ultimo-papelito/"},
+{"nombre": "LaFerropedia: «1958 // Nace Papelito» (305 partidos y 45 goles)", "url": "https://laferropedia.com/1958-nace-papelito/"},
+{"nombre": "LaFerropedia: ficha de Claudio Crocco", "url": "https://laferropedia.com/persona/claudio-crocco/"},
+{"nombre": "Fútbol Argentino 1985-86 (anuario de AFA, historical-lineups.com): fechas 21, 23, 24 y 25, plantel y tabla final", "url": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1985-86.pdf"},
+{"nombre": "RSSSF: Argentina 1985/86 (resultados por fecha y tabla final)", "url": "https://rsssf.org/tablesa/arg86.html"},
+{"nombre": "Wikipedia (en): 1985–86 Argentine Primera División", "url": "https://en.wikipedia.org/wiki/1985%E2%80%9386_Argentine_Primera_Divisi%C3%B3n"},
+{"nombre": "Wikipedia (en): Claudio Crocco", "url": "https://en.wikipedia.org/wiki/Claudio_Crocco"}
+]
 }
 ],
 "12-19": [
