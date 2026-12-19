@@ -411,7 +411,19 @@
 {
 "id": 8093,
 "titulo": "Cierre con cinco goles",
-"texto": "Un lunes, ya sin chances, Ferro le ganó 3-2 a Argentinos en la última fecha del Apertura 94, con goles de Duré, Chaparrito y el Indio Molina."
+"texto": "Un lunes, ya sin chances, Ferro le ganó 3-2 a Argentinos en la última fecha del Apertura 94, con goles de Duré, Chaparrito y el Indio Molina.",
+"desarrollo": [
+"El Apertura 94 fue el del River invicto: 20 equipos, 19 fechas, y el Millonario se lo llevó con 31 puntos. En esa época el triunfo valía dos puntos, y al Verdolaga le costó juntarlos. El peor golpe llegó un jueves de noviembre, por la fecha 15: Vélez ganó 6-1 en cancha de Ferro.",
+"La última fecha se jugó casi entera entre el viernes 16 y el domingo 18 de diciembre. El partido de Ferro con Argentinos quedó solo para el lunes 19, de local, y ahí el equipo cerró el torneo con un 3-2 ante un rival que terminó quinto, con 22 puntos.",
+"Ese triunfo dejó a Oeste 16.º entre 20, con 16 puntos: 5 ganados, 6 empatados y 8 perdidos, 21 goles a favor y 30 en contra. Ferro volvió a sumar 16 en el Clausura 95 y, con un promedio de 0,921, quedó 14.º en la tabla del descenso. Los que se fueron a la B fueron Mandiyú y Talleres de Córdoba."
+],
+"fuentes": [
+{"nombre": "LaFerropedia: «1994 // El último de Apertura» (nota original)", "url": "https://laferropedia.com/1994-el-ultimo-de-apertura/"},
+{"nombre": "RSSSF: Argentina 1994/95 (resultados por fecha, tablas y promedios)", "url": "https://rsssf.org/tablesa/arg95.html"},
+{"nombre": "Wikipedia (en): 1994–95 Argentine Primera División", "url": "https://en.wikipedia.org/wiki/1994%E2%80%9395_Argentine_Primera_Divisi%C3%B3n"},
+{"nombre": "Weltfussball: Primera División 1994/95 Apertura (tabla y fecha 19)", "url": "https://www.weltfussball.de/wettbewerb/arg-primera-division-1994-1995-apertura"},
+{"nombre": "Weltfussball: Apertura 1994, fecha 15 (Ferro 1-6 Vélez)", "url": "https://www.weltfussball.de/spielplan/arg-primera-division-1994-apertura-spieltag/15/"}
+]
 }
 ],
 "12-20": [

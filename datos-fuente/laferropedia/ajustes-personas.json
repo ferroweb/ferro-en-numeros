@@ -19,5 +19,9 @@
   "https://laferropedia.com/persona/carlos-daniel-aimar/": {
     "ultimo": { "fecha": "1986-12-21", "partido": "Boca 0-Ferro 3" },
     "motivo": "La ficha dice que su último partido fue Boca 0-Ferro 4 (21/12/1986). Fue 0-3 según RSSSF (rsssf.org/tablesa/arg87.html, fecha 24: «Boca Juniors 0-3 Ferro Carril Oeste») e Historia de Boca (historiadeboca.com.ar/partido/boca-0-ferro-3-temporada-1986-87/2161.html, goles de Fantaguzzi, González y Fernández; DT de Ferro: Carlos Daniel Aimar)."
+  },
+  "https://laferropedia.com/persona/carlos-alejandro-dure/": {
+    "debut": { "fecha": "1994-10-02", "partido": "Ferro 0-River 1" },
+    "motivo": "La ficha dice que debutó en un Ferro 1-River 0 (2/10/1994). Fue 0-1: RSSSF (rsssf.org/tablesa/arg95.html, Apertura 1994, fecha 5, [Oct 2]: «Ferro Carril Oeste 0-1 River Plate») y Weltfussball (weltfussball.at/spielplan/arg-primera-division-1994-apertura-spieltag/5/, 02.10.1994: «Ferro Carril Oeste - River Plate 0:1»). Además River ganó ese torneo invicto (RSSSF y Wikipedia en inglés: 12 ganados, 7 empatados, 0 perdidos)."
   }
 }
