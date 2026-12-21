@@ -452,7 +452,18 @@
 {
 "id": 8120,
 "titulo": "Danza en el último minuto",
-"texto": "Última fecha del torneo de 1940 en Rosario: centro de Liztherman y cabezazo de Rodolfo Danza para el 1-1 con Newell's en el último minuto."
+"texto": "Última fecha del torneo de 1940 en Rosario: centro de Liztherman y cabezazo de Rodolfo Danza para el 1-1 con Newell's en el último minuto.",
+"desarrollo": [
+"Al campeonato de 1940 le quedaba una sola fecha y Boca ya era campeón desde hacía dos. A Ferro le tocaba cerrar el año en Rosario, contra Newell's, y la cita fue el sábado 21 de diciembre.",
+"No fue un partido cómodo. Newell's ganaba 1-0 y el reloj jugaba para los rosarinos, pero en el último minuto llegó un pase de José Liztherman y Rodolfo Danza, de cabeza, la metió para el 1-1.",
+"El año, en números, fue modesto: 27 puntos en 34 partidos, con 10 triunfos, 7 empates y 17 derrotas, 58 goles a favor y 75 en contra. Boca, el campeón, sumó 55. El cierre del Verdolaga, al menos, dejó mejor sabor: 1-0 a Platense en casa, derrota 4-1 con Racing, 2-0 a Estudiantes otra vez de local y ese empate que se trajo de Rosario."
+],
+"fuentes": [
+{ "nombre": "LaFerropedia: «1940 // Danza con fortuna» (nota original)", "url": "https://laferropedia.com/1940-danza-con-fortuna/" },
+{ "nombre": "RSSSF: Argentina 1940 (todos los partidos, con fechas)", "url": "https://rsssf.org/tablesa/arg40.html" },
+{ "nombre": "Historical Lineups: AFA, 1ª División 1940 (formaciones, goles y árbitros)", "url": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1940.pdf" },
+{ "nombre": "Wikipedia (en): 1940 Argentine Primera División", "url": "https://en.wikipedia.org/wiki/1940_Argentine_Primera_Divisi%C3%B3n" }
+]
 }
 ],
 "12-22": [
