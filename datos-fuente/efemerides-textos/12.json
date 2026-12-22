@@ -470,7 +470,24 @@
 {
 "id": 8136,
 "titulo": "Adiós al Cabezón",
-"texto": "2-1 a Instituto en Córdoba con goles de Marchesini y Candia. Fue el último partido de Héctor Cúper en Ferro, uno de los mejores defensores de la historia del club."
+"texto": "2-1 a Instituto en Córdoba con goles de Marchesini y Candia. Fue el último partido de Héctor Cúper en Ferro, uno de los mejores defensores de la historia del club.",
+"desarrollo": [
+"La temporada 1988/89 traía una novedad rara: los empates se definían por penales. Ganar en los noventa minutos valía tres puntos; si había igualdad, el que se quedaba con la serie sumaba dos y el otro, uno. Con ese reglamento, el jueves 22 de diciembre de 1988, por la fecha 19, a Ferro le tocó visitar a Instituto en Córdoba.",
+"Esa vez no hizo falta patear desde los doce pasos. Víctor Marchesini y Carlos Candia hicieron los goles, Instituto hizo el suyo y el Verdolaga se trajo el 2-1. En la defensa estuvo Héctor Cúper, y fue la última vez que se puso la camiseta de Ferro.",
+"Al Cabezón no hace falta presentarlo en Caballito: jugó 463 partidos con el club y fue parte de los dos títulos, los Nacionales de 1982 y 1984. Su siguiente equipo fue Huracán.",
+"El torneo siguió sin él. Ferro cerró 18.º entre 20 equipos, con 45 puntos en 38 partidos (8 ganados, 14 empatados y 16 perdidos), y el campeón fue Independiente, con 84."
+],
+"fuentes": [
+{ "nombre": "LaFerropedia: «1988 // Cabezón Cúper, un 2 inolvidable» (nota original)", "url": "https://laferropedia.com/1988-cabezon-cuper-un-2-inolvidable/" },
+{ "nombre": "LaFerropedia: ficha de Héctor Raúl Cúper", "url": "https://laferropedia.com/persona/hector-raul-cuper/" },
+{ "nombre": "RSSSF: Argentina 1988/89 (todos los partidos, con fechas, y tabla final)", "url": "https://rsssf.org/tablesa/arg89.html" },
+{ "nombre": "Historical Lineups: AFA, 1ª División 1988/89 (formaciones, goles y árbitros)", "url": "https://historical-lineups.com/wp-content/uploads/2019/11/1988-89.pdf" },
+{ "nombre": "Wikipedia (en): 1988–89 Argentine Primera División", "url": "https://en.wikipedia.org/wiki/1988%E2%80%9389_Argentine_Primera_Divisi%C3%B3n" },
+{ "nombre": "Wikipedia (en): Héctor Cúper", "url": "https://en.wikipedia.org/wiki/H%C3%A9ctor_C%C3%BAper" },
+{ "nombre": "El Gráfico: «Ferro 1984»", "url": "https://www.elgrafico.com.ar/articulo/1088/2577/ferro-1984" },
+{ "nombre": "El Gráfico: «2007. A 25 años del primer título de Ferro»", "url": "https://www.elgrafico.com.ar/articulo/1088/35233/2007-a-25-anios-del-primer-titulo-de-ferro" },
+{ "nombre": "El Gráfico: «La norma \"futurista\" en el fútbol de Japón que remite a un \"invento argentino\" de hace casi 40 años» (puntos y penales en 1988/89)", "url": "https://www.elgrafico.com.ar/articulo/la-jornada-esta-aqui/97642/la-norma-futurista-en-el-futbol-de-japon-que-remite-a-un-invento-argentino-de-hace-casi-40-anios" }
+]
 }
 ],
 "12-23": [

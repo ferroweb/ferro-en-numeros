@@ -23,5 +23,9 @@
   "https://laferropedia.com/persona/carlos-alejandro-dure/": {
     "debut": { "fecha": "1994-10-02", "partido": "Ferro 0-River 1" },
     "motivo": "La ficha dice que debutó en un Ferro 1-River 0 (2/10/1994). Fue 0-1: RSSSF (rsssf.org/tablesa/arg95.html, Apertura 1994, fecha 5, [Oct 2]: «Ferro Carril Oeste 0-1 River Plate») y Weltfussball (weltfussball.at/spielplan/arg-primera-division-1994-apertura-spieltag/5/, 02.10.1994: «Ferro Carril Oeste - River Plate 0:1»). Además River ganó ese torneo invicto (RSSSF y Wikipedia en inglés: 12 ganados, 7 empatados, 0 perdidos)."
+  },
+  "https://laferropedia.com/persona/hector-raul-cuper/": {
+    "ultimo": { "fecha": "1988-12-22", "partido": "Instituto (Córdoba) 1-Ferro 2" },
+    "motivo": "La ficha dice Ferro 1-Instituto (Córdoba) 2, como si Ferro hubiera sido local y perdido. Ferro ganó 2-1 de visitante: RSSSF (rsssf.org/tablesa/arg89.html, fecha 19, 22/12/1988: «Instituto (Cba.) 1-2 Ferro Carril Oeste») y Historical Lineups (historical-lineups.com/wp-content/uploads/2019/11/1988-89.pdf, 19ª fecha, 22/12/1988, Instituto 1-2 Ferro con Cúper titular); y la efeméride 8136 de LaFerropedia («En Córdoba, Ferro vence 2-1 a Instituto»)."
   }
 }
