@@ -494,7 +494,21 @@
 {
 "id": 8161,
 "titulo": "A un punto de la doble corona",
-"texto": "Última fecha del Metro 84: Gargini abrió el marcador, pero Estudiantes empató 1-1. Ferro terminó a un punto del campeón, Argentinos."
+"texto": "Última fecha del Metro 84, en La Plata: Gargini puso arriba al Verdolaga, Estudiantes lo igualó 1-1 y el título se lo llevó Argentinos por un punto.",
+"desarrollo": [
+"El Verdolaga llegó a la última fecha del Metropolitano 1984 con 49 puntos, igualado con Argentinos, y con Estudiantes dos más abajo. Ya tenía guardado el Nacional de ese mismo año, así que lo que estaba en juego era quedarse con los dos títulos de la temporada. Y el fixture lo mandaba justo a La Plata, contra el tercero, el domingo 23 de diciembre.",
+"A los 31 la mandó adentro Gargini y, por un par de minutos, el campeonato fue de Ferro: Argentinos todavía no le ganaba a Temperley. Enseguida llegó el penal de Olguín y todo volvió a quedar parejo. En el segundo tiempo empató Estudiantes, y Ferro ya no pudo volver a ponerse adelante.",
+"Para colmo, el festejo fue en Caballito. Argentinos hizo de local en la cancha de Ferro y le ganó 1-0 a Temperley; a pocos minutos del final, su gente ya estaba adentro del campo celebrando.",
+"La tabla quedó Argentinos 51, Ferro 50 y Estudiantes 48, con 36 partidos para cada uno de los 19 equipos. Oeste fue el equipo al que menos le hicieron: 18 goles en esos 36 partidos. Y en noviembre le había ganado 2-0 a Argentinos en Caballito, aunque en la planilla figuraba como visitante."
+],
+"fuentes": [
+{ "nombre": "LaFerropedia: «1984 // Tan cerca de la doble corona» (nota original)", "url": "https://laferropedia.com/1984-tan-cerca-de-la-doble-corona/" },
+{ "nombre": "RSSSF: Argentina 1984 (Nacional y Metropolitano, todos los partidos con fechas y tabla final)", "url": "https://rsssf.org/tablesa/arg84.html" },
+{ "nombre": "Historical Lineups: AFA, Crónicas y Estadísticas 1984 (formaciones, goles, canchas y resumen del Metropolitano)", "url": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1984.pdf" },
+{ "nombre": "El Gráfico: «1984. ¡Argentinos campeón!»", "url": "https://www.elgrafico.com.ar/articulo/1090/35604/1984-%C2%A1argentinos-campeon!" },
+{ "nombre": "Wikipedia (en): 1984 Argentine Primera División", "url": "https://en.wikipedia.org/wiki/1984_Argentine_Primera_Divisi%C3%B3n" },
+{ "nombre": "Estadísticas Casla: Metropolitano 1984", "url": "https://estadisticascasla.com/torneo/metropolitano-1984" }
+]
 }
 ],
 "12-24": [
