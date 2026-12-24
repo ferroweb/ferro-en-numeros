@@ -515,7 +515,22 @@
 {
 "id": 8165,
 "titulo": "Diez goles para el arbolito",
-"texto": "En Nochebuena, Argentinos 6, Ferro 4. Ferro llegó a ganar 2-0 y 4-2, con goles de Dacunto, Gandulla, Emeal y Albarracín."
+"texto": "En Nochebuena, Argentinos 6, Ferro 4. Ferro llegó a ganar 2-0 y 4-2, con goles de Dacunto, Gandulla, Emeal y Albarracín.",
+"desarrollo": [
+"El campeonato de 1935 ya estaba resuelto: Boca había terminado arriba, con 58 puntos. Al Verdolaga le quedaba una deuda, el partido de la fecha 33 contra Argentinos, que se había postergado y fue a parar al 24 de diciembre. Dos días antes, en la fecha 34, Ferro había empatado 0-0 con River en Caballito.",
+"En la primera rueda, allá por julio, Oeste le había ganado 4-0 a Argentinos. Y en Nochebuena parecía que la historia iba por el mismo lado: con goles de Dacunto, Gandulla, Albarracín y Emeal, el equipo de Caballito se puso 2-0 y, más adelante, 4-2.",
+"Pero esa ventaja se fue al tacho. Argentinos metió cuatro al hilo y se lo terminó llevando 6-4. Salvador Pedicino, el arquero de Ferro ese día, tuvo que ir a buscar la pelota adentro seis veces.",
+"El Verdolaga cerró el torneo octavo entre 18 equipos, con 36 puntos en 34 partidos (15 ganados, 6 empatados y 13 perdidos), 60 goles a favor y 66 en contra. Argentinos, con esos dos puntos, llegó a 20 y terminó 16.º."
+],
+"fuentes": [
+{ "nombre": "LaFerropedia: «1935 // 10 goles para el arbolito» (nota original)", "url": "https://laferropedia.com/1935-10-goles-para-el-arbolito/" },
+{ "nombre": "LaFerropedia: «1935 // 0 a 0 con River»", "url": "https://laferropedia.com/1935-0-a-0-con-river/" },
+{ "nombre": "LaFerropedia: «1935 // Goleada a Argentinos»", "url": "https://laferropedia.com/1935-goleada-a-argentinos/" },
+{ "nombre": "RSSSF: Argentina 1935 (todos los partidos, con fechas)", "url": "https://rsssf.org/tablesa/arg35.html" },
+{ "nombre": "Historical Lineups: Fútbol Argentino, Crónicas y Estadísticas 1935 (formaciones, goles y tabla final)", "url": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1935.pdf" },
+{ "nombre": "Wikipedia (en): 1935 Argentine Primera División", "url": "https://en.wikipedia.org/wiki/1935_Argentine_Primera_Divisi%C3%B3n" },
+{ "nombre": "Wikipedia (es): Campeonato de Primera División 1935 (Argentina)", "url": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1935_(Argentina)" }
+]
 }
 ],
 "12-25": [
