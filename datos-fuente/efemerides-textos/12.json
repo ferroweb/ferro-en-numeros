@@ -537,7 +537,24 @@
 {
 "id": 8167,
 "titulo": "Navidad con victoria",
-"texto": "2-1 a Gimnasia de La Plata con dos goles de Osvaldo Falcioni, que jugó en el club entre 1921 y 1924."
+"texto": "2-1 a Gimnasia de La Plata con dos goles de Osvaldo Falcioni, que jugó en el club entre 1921 y 1924.",
+"desarrollo": [
+"En 1923 el fútbol argentino tenía dos ligas, y Ferro jugaba la de la Asociación Amateurs, la misma de Gimnasia de La Plata. Fue un torneo de 21 equipos a una sola rueda, y el campeón terminó siendo San Lorenzo.",
+"A fin de año al Verdolaga le tocaron dos partidos en tres días. El 23 de diciembre fue 1-1 con Defensores de Belgrano, y el 25, en pleno día de Navidad, Oeste le ganó 2-1 a Gimnasia.",
+"Esos dos goles pesan más si se mira el torneo completo, que recién terminó de jugarse en enero de 1924. Ferro hizo 12 en 20 partidos, la cifra más baja del campeonato junto con la de Estudiantes, y le metieron 26. De sus 6 triunfos, dos le llegaron sin jugar los partidos oficiales, ante Platense y Argentino del Sud. Con 3 empates y 11 derrotas llegó a 15 puntos y terminó en la parte de abajo de la tabla."
+],
+"fuentes": [
+{"nombre": "LaFerropedia: «1923 // Triunfo en Navidad» (nota original)", "url": "https://laferropedia.com/1923-triunfo-en-navidad/"},
+{"nombre": "LaFerropedia: «1923 // Empate con Defensores»", "url": "https://laferropedia.com/1923-empate-con-defensores/"},
+{"nombre": "LaFerropedia: «1923 // 0 a 0 para empezar»", "url": "https://laferropedia.com/1923-0-a-0-para-empezar/"},
+{"nombre": "LaFerropedia: «1923 // Platense no quiere jugar»", "url": "https://laferropedia.com/1923-platense-no-quiere-jugar/"},
+{"nombre": "LaFerropedia: «1924 // Derrota contra Racing»", "url": "https://laferropedia.com/1924-derrota-contra-racing/"},
+{"nombre": "LaFerropedia: «1924 // Últimos puntos, sin jugar»", "url": "https://laferropedia.com/1924-ultimos-puntos-sin-jugar/"},
+{"nombre": "RSSSF: Argentina 1923 (las dos ligas, todos los partidos con fechas y tablas)", "url": "https://rsssf.org/tablesa/arg23.html"},
+{"nombre": "RSSSF: Final Tables Argentina 1921-1930", "url": "https://rsssf.org/tablesa/arghist-ama1920s.html"},
+{"nombre": "RSSSF: Club Ferrocarril Oeste (campañas por temporada)", "url": "https://rsssf.org/tablesf/fco.html"},
+{"nombre": "Wikipedia (en): 1923 in Argentine football", "url": "https://en.wikipedia.org/wiki/1923_in_Argentine_football"}
+]
 }
 ],
 "12-26": [
