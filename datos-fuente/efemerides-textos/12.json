@@ -560,8 +560,30 @@
 "12-26": [
 {
 "id": 8185,
-"titulo": "Adiós al DT del ascenso del 70",
-"texto": "Murió Ricardo Aráuz. Tomó a un Ferro que estaba en el fondo de la tabla y lo terminó subiendo a Primera vía Reclasificatorio, en 1970."
+"titulo": "Adiós a Ricardo Aráuz",
+"texto": "Murió Ricardo Aráuz, que dirigió a Ferro en la Primera B de 1970 hasta fines de agosto. El ascenso de ese año lo terminó Mario Imbelloni. Antes, en 1965, Aráuz había sacado campeón de la B a Colón.",
+"desarrollo": [
+"Ferro se había ido a la B en 1968, después de perder un Reclasificatorio, y en 1969 ganó la rueda final de la B pero se le escapó el ascenso en el cuadrangular con los de Primera. En el 70 había que volver, y el torneo era largo: 16 equipos, 30 fechas, y solo los 8 de arriba pasaban a la rueda que daba el pase al cuadrangular por la vuelta a Primera.",
+"Según las notas de LaFerropedia, Aráuz agarró el equipo con el campeonato empezado, desde la fecha 13, y arrancó con un 3-0 a Deportivo Español. Fueron 10 partidos con él en el banco: 3 ganados, 3 empatados y 4 perdidos. El último, un 0-2 de local con Almagro, cerró su ciclo.",
+"Con Mario Imbelloni, Oeste se metió en la rueda de los 8 por la ventana: octavo, con 33 puntos en 30 partidos. Ahí cambió todo: ganó 5 de sus 7 partidos, terminó primero con 10 puntos y se ganó el lugar en el cuadrangular final contra Colón y Quilmes, que venían de Primera, y Almirante Brown.",
+"Ese cuadrangular lo ganó de punta a punta: 3-0 a Colón en la cancha de Unión, 3-1 a Brown y 4-0 a Quilmes el 19 de diciembre. Diez goles a favor, uno en contra, y el Verdolaga de vuelta en Primera. Colón, justamente, era el club al que Aráuz había sacado campeón de la B cinco años antes."
+],
+"fuentes": [
+{"nombre": "LaFerropedia: «2013 // El adiós al DT campeón del 70» (nota original)", "url": "https://laferropedia.com/2013-el-adios-al-dt-campeon-del-70/"},
+{"nombre": "LaFerropedia: «1970 // Tarde de debut y triunfo»", "url": "https://laferropedia.com/1970-tarde-de-debut-y-triunfo/"},
+{"nombre": "LaFerropedia: «1970 // Derrota y fin de ciclo»", "url": "https://laferropedia.com/1970-derrota-y-fin-de-ciclo/"},
+{"nombre": "LaFerropedia: «1970 // Imbelloni, con el pie derecho»", "url": "https://laferropedia.com/1970-imbelloni-debuta-con-el-pie-derecho/"},
+{"nombre": "LaFerropedia: «1970 // Reclasificación con el pie derecho»", "url": "https://laferropedia.com/1970-reclasificacion-con-el-pie-derecho/"},
+{"nombre": "LaFerropedia: «1970 // De vuelta en la A»", "url": "https://laferropedia.com/1970-de-vuelta-en-la-a/"},
+{"nombre": "LaFerropedia: «1968 // Empate y descenso»", "url": "https://laferropedia.com/1968-empate-y-descenso/"},
+{"nombre": "LaFerropedia: «1969 // Tan cerca del ascenso...»", "url": "https://laferropedia.com/1969-tan-cerca-del-ascenso/"},
+{"nombre": "LaFerropedia: «1969 // El Ratón se va al Bosque»", "url": "https://laferropedia.com/1969-el-raton-se-va-al-bosque/"},
+{"nombre": "RSSSF: Argentina Second Level 1969", "url": "https://rsssf.org/tablesa/arg2-69.html"},
+{"nombre": "RSSSF: Argentina Second Level 1970 (todos los partidos, tablas y Reclasificatorio)", "url": "https://rsssf.org/tablesa/arg2-70.html"},
+{"nombre": "RSSSF: Argentina – Coaches of Championship Teams – Second Level", "url": "https://rsssf.org/players/arg-coach2-champ.html"},
+{"nombre": "Wikipedia (en): Ferro Carril Oeste (descenso de 1968)", "url": "https://en.wikipedia.org/wiki/Ferro_Carril_Oeste"},
+{"nombre": "El Litoral: «Ricardo Aráuz, un nombre clave en el ascenso del '65»", "url": "https://www.ellitoral.com/actualidad-sabalera/ricardo-arauz-nombre-clave-ascenso-65_0_nz8hnLcKGJ.html"}
+]
 }
 ],
 "12-28": [
