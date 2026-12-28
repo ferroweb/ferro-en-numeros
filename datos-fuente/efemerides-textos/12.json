@@ -590,7 +590,26 @@
 {
 "id": 8189,
 "titulo": "Victoria de fin de año",
-"texto": "3-1 a Tigre de visitante con goles de D'Alessandro, Sciarra y Sponda, a dos fechas del cierre del primer campeonato profesional."
+"texto": "3-1 a Tigre de visitante con goles de D'Alessandro, Sciarra y Sponda, cuando quedaban dos fechas para terminar el primer torneo profesional.",
+"desarrollo": [
+"En 1931 el fútbol argentino se partió en dos. Dieciocho clubes se fueron de la asociación amateur, armaron la Liga Argentina de Football y jugaron el primer campeonato profesional del país, y el Verdolaga fue uno de ellos. El arranque daba para ilusionarse: 2-0 a Argentinos el 31 de mayo y tres triunfos en las tres primeras fechas. Después hubo de todo, incluida una tarde para borrar: el 0-8 en cancha de Estudiantes, el 1° de noviembre.",
+"A Tigre ya le había ganado en la primera rueda, un 4-3 de local en septiembre. La revancha llegó en la fecha 32 de 34, con Ferro de visitante, y fue otra vez para el equipo de Caballito: 3-1.",
+"Fue el último festejo del torneo y la duodécima victoria. Las dos fechas que faltaban se jugaron en enero de 1932: un 2-2 ante Vélez y una derrota 3-2 con Racing. Oeste cerró décimo entre 18 equipos, con 32 puntos (12 ganados, 8 empatados y 14 perdidos), 60 goles a favor y 74 en contra. El título se lo llevó Boca; Tigre terminó 16°, con 23 puntos."
+],
+"fuentes": [
+{"nombre": "LaFerropedia: «1931 // La última victoria del año» (nota original)", "url": "https://laferropedia.com/1931-la-ultima-victoria-del-ano/"},
+{"nombre": "LaFerropedia: «1931 // Primer partido profesional»", "url": "https://laferropedia.com/1931-primer-partido-profesionalismo/"},
+{"nombre": "LaFerropedia: «1931 // Puntaje perfecto»", "url": "https://laferropedia.com/1931-puntaje-perfecto/"},
+{"nombre": "LaFerropedia: «1931 // Victoria desde los 30 segundos»", "url": "https://laferropedia.com/1931-victoria-desde-los-30-segundos/"},
+{"nombre": "LaFerropedia: «1931 // 8: un papelón»", "url": "https://laferropedia.com/1931-8-un-papelon/"},
+{"nombre": "LaFerropedia: «1931 // Larrañaga, al minuto»", "url": "https://laferropedia.com/1931-larranaga-al-minuto/"},
+{"nombre": "LaFerropedia: «1932 // Empate con Vélez»", "url": "https://laferropedia.com/1932-empate-con-velez/"},
+{"nombre": "LaFerropedia: «1932 // Cierre del primer torneo profesional»", "url": "https://laferropedia.com/1932-cierre-del-primer-torneo-profesional/"},
+{"nombre": "RSSSF: Argentina 1931 (todos los partidos y tabla final)", "url": "https://rsssf.org/tablesa/arg31.html"},
+{"nombre": "RSSSF: Club Ferrocarril Oeste (campañas)", "url": "https://rsssf.org/tablesf/fco.html"},
+{"nombre": "Wikipedia (en): 1931 Argentine Primera División", "url": "https://en.wikipedia.org/wiki/1931_Argentine_Primera_Divisi%C3%B3n"},
+{"nombre": "Wikipedia (it): Primera División 1931 (Argentina)", "url": "https://it.wikipedia.org/wiki/Primera_Divisi%C3%B3n_1931_(Argentina)"}
+]
 }
 ],
 "12-29": [
