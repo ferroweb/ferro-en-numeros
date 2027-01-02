@@ -2,8 +2,47 @@
 "01-02": [
 {
 "id": 8216,
-"titulo": "Cuando el partido terminó a las piñas",
-"texto": "River ganaba 3-0 en el cierre de la temporada 1920 cuando los backs Alberto Pini y Santos Barberá la emprendieron contra el árbitro Lorenzo Martínez. Expulsados los dos y partido suspendido: el final de temporada más caliente que se recuerde."
+"titulo": "El día que le pegaron al juez",
+"texto": "River ganaba 3-0 en el cierre de la temporada 1920 cuando los backs Alberto Pini y Santos Barberá la emprendieron contra el árbitro Lorenzo Martínez. Martínez echó a los dos y ahí se terminó el partido.",
+"desarrollo": [
+"El torneo de 1920 de la Asociación Amateurs tuvo 19 equipos y se estiró hasta el verano siguiente. Ferro lo terminó en la mitad de abajo: undécimo, empatado con Estudiantil Porteño.",
+"Igual, el cierre venía con viento a favor. El 28 de noviembre le ganó 2-1 a Lanús, el 8 de diciembre goleó 4-1 a Tigre, cuatro días después se impuso 2-1 ante Estudiantes y enseguida sumó los puntos del partido con Platense. Cuatro partidos seguidos sumando de a dos antes del último, el del 2 de enero de 1921 contra River.",
+"Ese día no hubo caso: River ganó 3-0. Según LaFerropedia, el árbitro terminó golpeado y el partido se cortó a los 20 minutos del segundo tiempo, pero el resultado quedó así. River, que peleaba el título con Racing, lo liquidó una semana después: el 9 de enero le ganó 2-0 a Quilmes en la cancha de Independiente y dio la vuelta, con 25 triunfos, 6 empates y 3 derrotas en 34 partidos, dos puntos más que Racing."
+],
+"fuentes": [
+{
+"nombre": "LaFerropedia: «1921 // Escándalo: golpes contra el árbitro» (nota original)",
+"url": "https://laferropedia.com/1921-pendiente-contra-river/"
+},
+{
+"nombre": "LaFerropedia: «1920 // Con Lanús vuelven los goles»",
+"url": "https://laferropedia.com/1920-con-lanus-vuelven-los-goles/"
+},
+{
+"nombre": "LaFerropedia: «1920 // Una a favor»",
+"url": "https://laferropedia.com/1920-una-a-favor/"
+},
+{
+"nombre": "LaFerropedia: «1920 // Suspendido por incidentes»",
+"url": "https://laferropedia.com/1920-suspendido-por-incidentes/"
+},
+{
+"nombre": "LaFerropedia: «1920 // Calamar no sale a jugar»",
+"url": "https://laferropedia.com/1920-calamar-no-sale-a-jugar/"
+},
+{
+"nombre": "LaFerropedia: «1920 // Derrota como local»",
+"url": "https://laferropedia.com/1920-derrota-como-local/"
+},
+{
+"nombre": "RSSSF: Argentina 1920 (tabla final y partidos de la Asociación Amateurs)",
+"url": "https://rsssf.org/tablesa/arg20.html"
+},
+{
+"nombre": "Canal 26: «A 105 años de un hecho insólito: cuando Boca y River salieron campeones de Primera el mismo día» (9/1/2026)",
+"url": "https://www.canal26.com/deportes/2026/01/09/a-105-anos-de-un-hecho-insolito-el-dia-que-boca-y-river-salieron-campeones-de-primera-el-mismo-dia/"
+}
+]
 }
 ],
 "01-03": [
